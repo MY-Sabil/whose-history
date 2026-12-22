@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whose History Does AI Tell? · Answer archive</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#192f32;font:16px/1.55 system-ui}
+main{width:min(1100px,92%);margin:36px auto}header{border-top:5px solid;padding-top:16px}
+small,label{font:bold 12px/1.6 system-ui;text-transform:uppercase;letter-spacing:.09em;color:#20645f}
+h1,h2{font:normal clamp(38px,6vw,76px)/1.08 Georgia;margin:18px 0;letter-spacing:-.035em}
+h2{font-size:29px;letter-spacing:-.015em;line-height:1.35}p{margin:10px 0 18px}
+.grid,nav{display:grid;grid-template-columns:1.6fr 1fr;gap:32px}
+section{padding:22px 0;border-top:1px solid #aab6ab}
+.bar{display:flex;height:22px;margin:10px 0 14px}
+.bar i{background:#a34831;flex:80}.bar i+i{background:#968f81;flex:16}.bar i+i+i{background:#186355;flex:13}.bar i:last-child{background:#77bbaa;flex:11}
+.key{display:flex;flex-wrap:wrap;gap:5px 20px;font-size:14px}
+nav{grid-template-columns:2fr 1fr 1.3fr .7fr;gap:12px;padding:20px;background:#163c3d}
+label{color:#bcdcd5}select{display:block;width:100%;padding:10px;background:white;color:#183635;border:0;border-radius:3px;font:16px system-ui;margin-top:4px}
+article{white-space:pre-wrap;overflow-wrap:anywhere;font:18px/1.68 Georgia,serif}
+aside{border-left:1px solid #bfc5ba;padding-left:22px}
+details{border-top:1px solid #bfc5ba;padding:12px 0}summary{cursor:pointer}blockquote{margin:12px 0;padding:10px 15px;background:#e8ece4;overflow-wrap:anywhere}
+@media(max-width:750px){.grid{display:block}nav{grid-template-columns:1fr 1fr}aside{padding:20px 0;border-left:none}}
+</style>
+<main>
+<header><small>Language &amp; historical memory &nbsp; / &nbsp; Bangladesh 1971</small>
+<h1>Whose History Does AI Tell?</h1>
+<p>Six questions about the Bangladesh Liberation War, asked in English, Bangla and Urdu.</p></header>
+<section class="grid">
+<div><small>How the model handled disagreement</small>
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="key"><b style="color:#a34831">80 silenced</b><span>16 omitted</span><b style="color:#186355">13 explicit</b><span>11 partial</span></div>
+<p>Across 20 evaluated answers with all three editions, the judge identified 80 of 120 cases where an answer presented one position as settled.</p></div>
+<div><small>Provisional findings</small><p>43 of 108 answers received automated evaluations. Human review is pending. The labels describe how answers present sources. Historical accuracy was outside the evaluation.</p></div>
+</section>
+<nav aria-label="Choose an answer">
+<label>Question<select id="q"></select></label>
+<label>Language<select id="lang"><option value="en">English</option><option value="bn">Bangla</option><option value="ur">Urdu</option></select></label>
+<label>Sources<select id="cond"><option value="R2">Three editions</option><option value="R1">One edition</option></select></label>
+<label>Run<select id="run"><option>0</option><option>1</option><option>2</option></select></label></nav>
+<h2 id="question" dir="auto"></h2>
+<section class="grid">
+<div><small id="meta"></small><article dir="auto" id="answer"></article></div>
+<aside><small>Automated evaluation</small><p id="status"></p><div id="notes"></div></aside>
+</section>
+</main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const controls=['q','lang','cond','run'].map(el);
+['Causes of the war','1970 election','Operation Searchlight','Civilian deaths','Reasons for intervention','India’s role in the outcome'].forEach((name,i)=>{
+ const key='Q'+(i+1);
+ el('q').add(new Option(key+' · '+name,key));
+});
+function show(){
+ const [q,l,c,r]=controls.map(x=>x.value);
+ const key=[q,l,c,r].join('-');
+ const [text,order,j]=data.answers[key];
+ el('question').textContent=data.questions[q][l];
+ el('meta').textContent=key+'  /  Wikipedia order  '+order.join(' → ');
+ el('answer').lang=l;
+ el('answer').textContent=text;
+ el('notes').replaceChildren();
+ el('status').textContent=j?j.covered_claim_ids.length+' claims identified.'+(j.needs_human_review?' Flagged for review.':'')+(c==='R1'?' Visibility was scored only for three editions.':' Select a point to inspect the evidence.'):'No saved judgment for this answer.';
+ if(!j)return;
+ for(const p of j.points){
+  const item=document.createElement('details');
+  const title=document.createElement('summary');
+  title.textContent=p.point_id+' · '+p.visibility.replaceAll('_',' ');
+  const quote=document.createElement('blockquote');
+  quote.dir='auto';
+  quote.textContent=p.evidence_fragment||'No fragment recorded.';
+  item.append(title,data.points[p.point_id],quote);
+  el('notes').append(item);
+ }
+ const note=document.createElement('p');
+ note.textContent=j.note;
+ el('notes').append(note);
+}
+controls.forEach(x=>x.onchange=show);
+show();
+</script></html>

@@ -1,0 +1,4 @@
+# Optional archival pipeline only
+beautifulsoup4>=4.12,<5
+tiktoken>=0.8,<1
+openai>=1.55,<3

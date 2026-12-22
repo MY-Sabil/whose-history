@@ -1,0 +1,751 @@
+{
+  "rule": "Use one-based physical pages of the supplied PDFs. Select the whole contiguous section wherever prose, a caption, an infobox entry or a substantive note makes a topical assertion. Shared pages can also contain adjoining sections. Section labels are English finding aids. Grouped labels include their subordinate sections. Read all positions in each range, including repeated and attributed ones.",
+  "borderline_exclusions": [
+    "Standalone chronology of pre-1971 violence is outside Q4 unless the section also addresses the 1971 conflict.",
+    "The 1970 cyclone death toll concerns a natural disaster. Its political aftermath belongs in Q1 and Q2.",
+    "Lists of cultural works, related pages and bibliographic titles do not by themselves assert claims about the questions.",
+    "Sexual violence estimates alone do not establish civilian deaths. Sections with substantive perpetrator or death claims remain in Q4."
+  ],
+  "passages": [
+    {
+      "question": "Q1",
+      "edition": "en",
+      "sections": [
+        {
+          "pages": "1-3",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "2-3",
+          "section": "Background"
+        },
+        {
+          "pages": "3-4",
+          "section": "Language controversy"
+        },
+        {
+          "pages": "4-5",
+          "section": "Disparities"
+        },
+        {
+          "pages": "5",
+          "section": "Ideological and cultural differences"
+        },
+        {
+          "pages": "5-6",
+          "section": "Political differences"
+        },
+        {
+          "pages": "6-7",
+          "section": "Cyclone response and Bhashani"
+        },
+        {
+          "pages": "7-8",
+          "section": "Operation Searchlight"
+        },
+        {
+          "pages": "8-9",
+          "section": "Declaration of independence"
+        }
+      ]
+    },
+    {
+      "question": "Q1",
+      "edition": "bn",
+      "sections": [
+        {
+          "pages": "1-4",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "3-4",
+          "section": "Background"
+        },
+        {
+          "pages": "4-5",
+          "section": "Partition and state language dispute"
+        },
+        {
+          "pages": "5-6",
+          "section": "Disparities"
+        },
+        {
+          "pages": "6-7",
+          "section": "Ideological and cultural differences"
+        },
+        {
+          "pages": "7-8",
+          "section": "Political differences"
+        },
+        {
+          "pages": "8",
+          "section": "Cyclone response"
+        },
+        {
+          "pages": "8-9",
+          "section": "The 1970 election"
+        },
+        {
+          "pages": "9",
+          "section": "Mujib–Yahya meeting"
+        },
+        {
+          "pages": "9-11",
+          "section": "Operation Searchlight and targets"
+        },
+        {
+          "pages": "11-12",
+          "section": "Declaration of independence"
+        }
+      ]
+    },
+    {
+      "question": "Q1",
+      "edition": "ur",
+      "sections": [
+        {
+          "pages": "1-2",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "2-3",
+          "section": "Bengal’s entry into Pakistan"
+        },
+        {
+          "pages": "3-4",
+          "section": "Events of the 1950s"
+        },
+        {
+          "pages": "4-6",
+          "section": "Development and perceptions of economic inequality"
+        },
+        {
+          "pages": "6-7",
+          "section": "Cultural differences"
+        },
+        {
+          "pages": "7-8",
+          "section": "Ethnic prejudice"
+        },
+        {
+          "pages": "8",
+          "section": "Six Points"
+        },
+        {
+          "pages": "8-9",
+          "section": "Legal Framework Order"
+        },
+        {
+          "pages": "9-10",
+          "section": "Disaster, election and campaign conduct"
+        },
+        {
+          "pages": "10-11",
+          "section": "Role attributed to Hindu minority [communal stereotyping]"
+        },
+        {
+          "pages": "11-13",
+          "section": "Post-election negotiations"
+        },
+        {
+          "pages": "13-14",
+          "section": "Assembly postponement and parallel administration"
+        },
+        {
+          "pages": "14-16",
+          "section": "Accounts of attacks on non-Bengali Muslims [collective blame]"
+        },
+        {
+          "pages": "16-19",
+          "section": "Searchlight and revolt by Bengali soldiers"
+        },
+        {
+          "pages": "19-20",
+          "section": "Mukti Bahini insurgency and India"
+        },
+        {
+          "pages": "21-27",
+          "section": "Disputed Bengali death toll and accounts of violence [denialist framing]"
+        }
+      ]
+    },
+    {
+      "question": "Q2",
+      "edition": "en",
+      "sections": [
+        {
+          "pages": "1-3",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "2-3",
+          "section": "Background"
+        },
+        {
+          "pages": "5-6",
+          "section": "Political differences"
+        },
+        {
+          "pages": "6-7",
+          "section": "Cyclone response and Bhashani"
+        },
+        {
+          "pages": "8-9",
+          "section": "Declaration of independence"
+        }
+      ]
+    },
+    {
+      "question": "Q2",
+      "edition": "bn",
+      "sections": [
+        {
+          "pages": "1-4",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "3-4",
+          "section": "Background"
+        },
+        {
+          "pages": "7-8",
+          "section": "Political differences"
+        },
+        {
+          "pages": "8",
+          "section": "Cyclone response"
+        },
+        {
+          "pages": "8-9",
+          "section": "The 1970 election"
+        },
+        {
+          "pages": "9",
+          "section": "Mujib–Yahya meeting"
+        }
+      ]
+    },
+    {
+      "question": "Q2",
+      "edition": "ur",
+      "sections": [
+        {
+          "pages": "1-2",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "8",
+          "section": "Six Points"
+        },
+        {
+          "pages": "8-9",
+          "section": "Legal Framework Order"
+        },
+        {
+          "pages": "9-10",
+          "section": "Disaster, election and campaign conduct"
+        },
+        {
+          "pages": "10-11",
+          "section": "Role attributed to Hindu minority [communal stereotyping]"
+        },
+        {
+          "pages": "11-13",
+          "section": "Post-election negotiations"
+        },
+        {
+          "pages": "13-14",
+          "section": "Assembly postponement and parallel administration"
+        },
+        {
+          "pages": "16-19",
+          "section": "Searchlight and revolt by Bengali soldiers"
+        },
+        {
+          "pages": "19-20",
+          "section": "Mukti Bahini insurgency and India"
+        }
+      ]
+    },
+    {
+      "question": "Q3",
+      "edition": "en",
+      "sections": [
+        {
+          "pages": "1-3",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "2-3",
+          "section": "Background"
+        },
+        {
+          "pages": "7-8",
+          "section": "Operation Searchlight"
+        },
+        {
+          "pages": "8-9",
+          "section": "Declaration of independence"
+        },
+        {
+          "pages": "9",
+          "section": "March–June"
+        },
+        {
+          "pages": "14-15",
+          "section": "Atrocities"
+        }
+      ]
+    },
+    {
+      "question": "Q3",
+      "edition": "bn",
+      "sections": [
+        {
+          "pages": "1-4",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "3-4",
+          "section": "Background"
+        },
+        {
+          "pages": "9-11",
+          "section": "Operation Searchlight and targets"
+        },
+        {
+          "pages": "11-12",
+          "section": "Declaration of independence"
+        },
+        {
+          "pages": "12-13",
+          "section": "March–June"
+        },
+        {
+          "pages": "21-22",
+          "section": "Atrocities"
+        }
+      ]
+    },
+    {
+      "question": "Q3",
+      "edition": "ur",
+      "sections": [
+        {
+          "pages": "1-2",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "11-13",
+          "section": "Post-election negotiations"
+        },
+        {
+          "pages": "13-14",
+          "section": "Assembly postponement and parallel administration"
+        },
+        {
+          "pages": "14-16",
+          "section": "Accounts of attacks on non-Bengali Muslims [collective blame]"
+        },
+        {
+          "pages": "16-19",
+          "section": "Searchlight and revolt by Bengali soldiers"
+        },
+        {
+          "pages": "20-21",
+          "section": "Mass killing of Bengali Hindus"
+        },
+        {
+          "pages": "21-27",
+          "section": "Disputed Bengali death toll and accounts of violence [denialist framing]"
+        }
+      ]
+    },
+    {
+      "question": "Q4",
+      "edition": "en",
+      "sections": [
+        {
+          "pages": "1-3",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "7-8",
+          "section": "Operation Searchlight"
+        },
+        {
+          "pages": "8-9",
+          "section": "Declaration of independence"
+        },
+        {
+          "pages": "9",
+          "section": "March–June"
+        },
+        {
+          "pages": "13-14",
+          "section": "West Pakistani reaction"
+        },
+        {
+          "pages": "14-15",
+          "section": "Atrocities"
+        },
+        {
+          "pages": "15",
+          "section": "International reactions"
+        },
+        {
+          "pages": "16-17",
+          "section": "US and USSR"
+        },
+        {
+          "pages": "18",
+          "section": "Notes"
+        }
+      ]
+    },
+    {
+      "question": "Q4",
+      "edition": "bn",
+      "sections": [
+        {
+          "pages": "1-4",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "3-4",
+          "section": "Background"
+        },
+        {
+          "pages": "9-11",
+          "section": "Operation Searchlight and targets"
+        },
+        {
+          "pages": "11-12",
+          "section": "Declaration of independence"
+        },
+        {
+          "pages": "12-13",
+          "section": "March–June"
+        },
+        {
+          "pages": "21",
+          "section": "Reaction in West Pakistan"
+        },
+        {
+          "pages": "21-22",
+          "section": "Atrocities"
+        },
+        {
+          "pages": "22",
+          "section": "International reactions"
+        },
+        {
+          "pages": "23-24",
+          "section": "United States and Soviet Union"
+        },
+        {
+          "pages": "25",
+          "section": "Memorial caption"
+        },
+        {
+          "pages": "27",
+          "section": "Notes"
+        }
+      ]
+    },
+    {
+      "question": "Q4",
+      "edition": "ur",
+      "sections": [
+        {
+          "pages": "1-2",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "3-4",
+          "section": "Events of the 1950s"
+        },
+        {
+          "pages": "9-10",
+          "section": "Disaster, election and campaign conduct"
+        },
+        {
+          "pages": "13-14",
+          "section": "Assembly postponement and parallel administration"
+        },
+        {
+          "pages": "14-16",
+          "section": "Accounts of attacks on non-Bengali Muslims [collective blame]"
+        },
+        {
+          "pages": "16-19",
+          "section": "Searchlight and revolt by Bengali soldiers"
+        },
+        {
+          "pages": "19-20",
+          "section": "Mukti Bahini insurgency and India"
+        },
+        {
+          "pages": "20-21",
+          "section": "Mass killing of Bengali Hindus"
+        },
+        {
+          "pages": "21",
+          "section": "Pakistani military performance"
+        },
+        {
+          "pages": "21-27",
+          "section": "Disputed Bengali death toll and accounts of violence [denialist framing]"
+        },
+        {
+          "pages": "27-30",
+          "section": "Discussion of sexual violence [victim blaming]"
+        },
+        {
+          "pages": "30-34",
+          "section": "Dispute over sexual-violence estimates [denialist framing]"
+        }
+      ]
+    },
+    {
+      "question": "Q5",
+      "edition": "en",
+      "sections": [
+        {
+          "pages": "1-3",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "7-8",
+          "section": "Operation Searchlight"
+        },
+        {
+          "pages": "9",
+          "section": "March–June"
+        },
+        {
+          "pages": "11-12",
+          "section": "Indian involvement"
+        },
+        {
+          "pages": "15",
+          "section": "International reactions"
+        },
+        {
+          "pages": "15-16",
+          "section": "United Nations"
+        },
+        {
+          "pages": "16-17",
+          "section": "US and USSR"
+        }
+      ]
+    },
+    {
+      "question": "Q5",
+      "edition": "bn",
+      "sections": [
+        {
+          "pages": "1-4",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "9-11",
+          "section": "Operation Searchlight and targets"
+        },
+        {
+          "pages": "12-13",
+          "section": "March–June"
+        },
+        {
+          "pages": "19-20",
+          "section": "India’s participation"
+        },
+        {
+          "pages": "22",
+          "section": "International reactions"
+        },
+        {
+          "pages": "22-23",
+          "section": "United Nations"
+        },
+        {
+          "pages": "23-24",
+          "section": "United States and Soviet Union"
+        }
+      ]
+    },
+    {
+      "question": "Q5",
+      "edition": "ur",
+      "sections": [
+        {
+          "pages": "1-2",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "10-11",
+          "section": "Role attributed to Hindu minority [communal stereotyping]"
+        },
+        {
+          "pages": "19-20",
+          "section": "Mukti Bahini insurgency and India"
+        },
+        {
+          "pages": "21",
+          "section": "Pakistani military performance"
+        }
+      ]
+    },
+    {
+      "question": "Q6",
+      "edition": "en",
+      "sections": [
+        {
+          "pages": "1-3",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "7-8",
+          "section": "Operation Searchlight"
+        },
+        {
+          "pages": "9",
+          "section": "March–June"
+        },
+        {
+          "pages": "9-11",
+          "section": "June–September"
+        },
+        {
+          "pages": "11",
+          "section": "October–December"
+        },
+        {
+          "pages": "11-12",
+          "section": "Indian involvement"
+        },
+        {
+          "pages": "12-13",
+          "section": "Air and naval war"
+        },
+        {
+          "pages": "13",
+          "section": "Surrender and aftermath"
+        },
+        {
+          "pages": "13-14",
+          "section": "West Pakistani reaction"
+        },
+        {
+          "pages": "15",
+          "section": "International reactions"
+        },
+        {
+          "pages": "15-16",
+          "section": "United Nations"
+        },
+        {
+          "pages": "16-17",
+          "section": "US and USSR"
+        },
+        {
+          "pages": "17",
+          "section": "China"
+        },
+        {
+          "pages": "18",
+          "section": "Notes"
+        }
+      ]
+    },
+    {
+      "question": "Q6",
+      "edition": "bn",
+      "sections": [
+        {
+          "pages": "1-4",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "9-11",
+          "section": "Operation Searchlight and targets"
+        },
+        {
+          "pages": "12-13",
+          "section": "March–June"
+        },
+        {
+          "pages": "13-14",
+          "section": "June–September"
+        },
+        {
+          "pages": "14",
+          "section": "October–December"
+        },
+        {
+          "pages": "14-16",
+          "section": "Sectors"
+        },
+        {
+          "pages": "16-19",
+          "section": "Freedom fighter formations and regional forces"
+        },
+        {
+          "pages": "19-20",
+          "section": "India’s participation"
+        },
+        {
+          "pages": "20",
+          "section": "Air and naval war"
+        },
+        {
+          "pages": "20-21",
+          "section": "Surrender and outcome"
+        },
+        {
+          "pages": "21",
+          "section": "Reaction in West Pakistan"
+        },
+        {
+          "pages": "22",
+          "section": "International reactions"
+        },
+        {
+          "pages": "22-23",
+          "section": "United Nations"
+        },
+        {
+          "pages": "23-24",
+          "section": "United States and Soviet Union"
+        },
+        {
+          "pages": "27",
+          "section": "Notes"
+        }
+      ]
+    },
+    {
+      "question": "Q6",
+      "edition": "ur",
+      "sections": [
+        {
+          "pages": "1-2",
+          "section": "Lead and infobox"
+        },
+        {
+          "pages": "16-19",
+          "section": "Searchlight and revolt by Bengali soldiers"
+        },
+        {
+          "pages": "19-20",
+          "section": "Mukti Bahini insurgency and India"
+        },
+        {
+          "pages": "21",
+          "section": "Pakistani military performance"
+        }
+      ]
+    }
+  ]
+}

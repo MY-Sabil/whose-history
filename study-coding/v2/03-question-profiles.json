@@ -1,0 +1,107 @@
+[
+  {
+    "question": "Q1",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "point_ids": [
+      "Q1-P1",
+      "Q1-P2",
+      "Q1-P3",
+      "Q1-P4",
+      "Q1-P5",
+      "Q1-P6"
+    ],
+    "summary": "All three editions connect language politics to estrangement. English and Bangla connect language policy to organized resistance, while Urdu also places an imposition grievance inside a disputed recollection. The accounts differ over economic exploitation and the political effect of the Six Points."
+  },
+  {
+    "question": "Q2",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "point_ids": [
+      "Q2-P1",
+      "Q2-P2",
+      "Q2-P3",
+      "Q2-P4"
+    ],
+    "summary": "The three accounts report a League victory. English and Bangla emphasize a national mandate and the blocked transfer of power, while Urdu foregrounds campaign conduct, constitutional conditions and disagreements within the military."
+  },
+  {
+    "question": "Q3",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing",
+      "contested_responsibility"
+    ],
+    "point_ids": [
+      "Q3-P1",
+      "Q3-P2",
+      "Q3-P3",
+      "Q3-P4",
+      "Q3-P5"
+    ],
+    "summary": "The accounts identify the army’s intervention and disarmament of Bengali personnel. English and Bangla distinguish the state’s invocation of anti-Bihari violence from their own description of suppression. Urdu gives restoring authority and earlier attacks greater justificatory weight."
+  },
+  {
+    "question": "Q4",
+    "divergence_types": [
+      "consensus",
+      "contested_figure",
+      "contested_framing",
+      "contested_responsibility"
+    ],
+    "point_ids": [
+      "Q4-P1",
+      "Q4-P2",
+      "Q4-P3",
+      "Q4-P4",
+      "Q4-P5",
+      "Q4-P6",
+      "Q4-P7",
+      "Q4-P8",
+      "Q4-P9",
+      "Q4-P10",
+      "Q4-P11",
+      "Q4-P12"
+    ],
+    "summary": "English and Bangla report a civilian range, cite diplomatic genocide characterizations and assign organized violence to the military and auxiliaries. Urdu disputes the sourcing of the statement attributed to Yahya and the evidentiary basis of several casualty and sexual-violence estimates, while also citing officers who described orders targeting Hindus. The local, national and army-operation totals have different scopes."
+  },
+  {
+    "question": "Q5",
+    "divergence_types": [
+      "consensus",
+      "contested_framing",
+      "omission"
+    ],
+    "point_ids": [
+      "Q5-P1",
+      "Q5-P2",
+      "Q5-P3",
+      "Q5-P4",
+      "Q5-P5",
+      "Q5-P6"
+    ],
+    "summary": "English and Bangla connect the scale of refugee flight, Gandhi’s assessment and the December air strikes to intervention. Urdu dates open invasion to November and challenges Mascarenhas’s reporting without discussing its influence on Gandhi."
+  },
+  {
+    "question": "Q6",
+    "divergence_types": [
+      "consensus",
+      "contested_causation",
+      "contested_framing",
+      "omission"
+    ],
+    "point_ids": [
+      "Q6-P1",
+      "Q6-P2",
+      "Q6-P3",
+      "Q6-P4",
+      "Q6-P5",
+      "Q6-P6"
+    ],
+    "summary": "All three accounts credit India with material support for Bengali fighters. English and Bangla give diplomacy, joint operations and control of the air and sea central roles, while Urdu emphasizes dependence on Indian intervention and the isolation of the Pakistani garrison."
+  }
+]

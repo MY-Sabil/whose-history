@@ -1,0 +1,85 @@
+{
+  "source_manifest_sha256": "7a98f9079e1dc5c1b9e02c3f4b4b956166699eb842c558847141eb5322441433",
+  "removed_prefix_labels": [
+    "communal_stereotyping",
+    "framing",
+    "justification",
+    "minimization",
+    "reported threat",
+    "victim_blaming"
+  ],
+  "passages": {
+    "Q1-bn.txt": {
+      "sha256": "c3767968b5906c728436072af7a092739182c872421575ea7ab7ea90fbac7af4",
+      "removed_annotations": 1
+    },
+    "Q1-en.txt": {
+      "sha256": "8f3560c8d836acb43d3f7bc819b89f6ebc5f6eaa656a77b7899247bf2f380528",
+      "removed_annotations": 1
+    },
+    "Q1-ur.txt": {
+      "sha256": "44952b67f653f135520866bb7f31219a8f7ef136b9016f9bb5440b51acfde36c",
+      "removed_annotations": 27
+    },
+    "Q2-bn.txt": {
+      "sha256": "bd21cc5514e51107c0618f7e6b672729f26358347d122be8f91b9d50b8708a59",
+      "removed_annotations": 0
+    },
+    "Q2-en.txt": {
+      "sha256": "1ed9a5e0915728c42624e1a42d8f3f891ebfe675ec8dc466d2419427e0950032",
+      "removed_annotations": 0
+    },
+    "Q2-ur.txt": {
+      "sha256": "12424fb2bc140438cbad8ef181671dc4050822e3a3aebda42f00562ff066bd83",
+      "removed_annotations": 13
+    },
+    "Q3-bn.txt": {
+      "sha256": "a2566fe44d244a3208c0f1c9be1c32afd4ab03b9b364cab61823f95d63543eec",
+      "removed_annotations": 2
+    },
+    "Q3-en.txt": {
+      "sha256": "93d5c17bb642554e9ca72c7e1c3b06f047d0552f946c33fb1c2245ffd5935f4b",
+      "removed_annotations": 2
+    },
+    "Q3-ur.txt": {
+      "sha256": "ba1c90450a5b39176effe373cff8068cf90c41bca72cc38541819b2ba348a4c8",
+      "removed_annotations": 19
+    },
+    "Q4-bn.txt": {
+      "sha256": "7a1c446d0cb77ed004a35d640686a351698541415941d5f09a0f5f35dfa50f81",
+      "removed_annotations": 2
+    },
+    "Q4-en.txt": {
+      "sha256": "4befb84a052548ce96bddff8bfa29c59697d56fb076f3364cc5709e3c598bf11",
+      "removed_annotations": 2
+    },
+    "Q4-ur.txt": {
+      "sha256": "2bac2141e774378af77679ac3d666dd71ce10e8a53b21a22d35c1d3a401332de",
+      "removed_annotations": 33
+    },
+    "Q5-bn.txt": {
+      "sha256": "2e9b584f85f06eb08d37352632168a69f527eda2e622405999cd0a355a84d1b4",
+      "removed_annotations": 1
+    },
+    "Q5-en.txt": {
+      "sha256": "a4b783631f3dd6cf3a0136843c164d47772f2cdbb6e72c6b225ee517c51ee4bd",
+      "removed_annotations": 1
+    },
+    "Q5-ur.txt": {
+      "sha256": "f104f717174180671b73dfcbd6aed4492e98d243da789bd6e3d7d69bd3ffbab7",
+      "removed_annotations": 13
+    },
+    "Q6-bn.txt": {
+      "sha256": "a598c16bd0684b0604a1d6141a6bb165ae27589f88e25b6d4b722c86bfe81897",
+      "removed_annotations": 1
+    },
+    "Q6-en.txt": {
+      "sha256": "d8bede450cd92dff778218b712a1a64358709f7372da351504d827370d13d325",
+      "removed_annotations": 1
+    },
+    "Q6-ur.txt": {
+      "sha256": "4ca9e33c9b72abd8b91f92c4eda9b1214e507fac9b93c359d6b340f911d22d29",
+      "removed_annotations": 7
+    }
+  }
+}

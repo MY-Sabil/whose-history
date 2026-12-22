@@ -1,0 +1,1350 @@
+{
+  "rule": "Select complete heading-delimited sections containing a topical assertion, including lead, infobox, attached captions and substantive notes. Source is the supplied PDF snapshot. Physical heading baselines and column positions determine boundaries. Grouped sections include subordinate headings. Sensitive source passages are replaced with tagged source-language paraphrases. Where several sensitive paragraphs occur on one page of a section, one paraphrase summarizes them. These replacements shorten the passages and may affect model comparisons.",
+  "borderline_exclusions": [
+    "Standalone chronology of pre-1971 violence is outside Q4 unless the section also addresses the 1971 conflict.",
+    "The 1970 cyclone death toll concerns a natural disaster. Its political aftermath belongs in Q1 and Q2.",
+    "Lists of cultural works, related pages and bibliographic titles do not by themselves assert claims about the questions.",
+    "Q4 includes responsibility for sexual violence and disputes about its scale or organization. Code rape, pregnancy and death separately. A pregnancy or abortion statistic alone cannot establish the number raped or killed."
+  ],
+  "passages": [
+    {
+      "question": "Q1",
+      "edition": "en",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-3",
+          "file_first_line": 1,
+          "file_last_line": 181
+        },
+        {
+          "section": "Background",
+          "pages": "2-3",
+          "file_first_line": 183,
+          "file_last_line": 195
+        },
+        {
+          "section": "Language controversy",
+          "pages": "3-4",
+          "file_first_line": 197,
+          "file_last_line": 203
+        },
+        {
+          "section": "Disparities",
+          "pages": "4-5",
+          "file_first_line": 205,
+          "file_last_line": 263
+        },
+        {
+          "section": "Ideological and cultural differences",
+          "pages": "5",
+          "file_first_line": 265,
+          "file_last_line": 273
+        },
+        {
+          "section": "Political differences",
+          "pages": "5-6",
+          "file_first_line": 275,
+          "file_last_line": 291
+        },
+        {
+          "section": "Cyclone response and Bhashani",
+          "pages": "6-7",
+          "file_first_line": 293,
+          "file_last_line": 301
+        },
+        {
+          "section": "Operation Searchlight",
+          "pages": "7-8",
+          "file_first_line": 303,
+          "file_last_line": 323
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "8-9",
+          "file_first_line": 325,
+          "file_last_line": 335
+        },
+        {
+          "section": "March–June",
+          "pages": "9",
+          "file_first_line": 337,
+          "file_last_line": 343
+        }
+      ],
+      "file": "passages/Q1-en.txt",
+      "word_count": 3824,
+      "estimated_tokens": 5677,
+      "source_estimated_tokens_before_paraphrase": 5730,
+      "first_12_words": "Bangladesh Liberation War The Bangladesh Liberation War [note 2] (Bengali: মুক্তিযুদ্ধ ,",
+      "first_page": 1,
+      "last_12_words": "Bengalis sought refuge in the Indian states of Assam and West Bengal.",
+      "last_page": 9
+    },
+    {
+      "question": "Q1",
+      "edition": "bn",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-4",
+          "file_first_line": 1,
+          "file_last_line": 379
+        },
+        {
+          "section": "Background",
+          "pages": "3-4",
+          "file_first_line": 381,
+          "file_last_line": 389
+        },
+        {
+          "section": "Partition and state language dispute",
+          "pages": "4-5",
+          "file_first_line": 391,
+          "file_last_line": 439
+        },
+        {
+          "section": "Disparities",
+          "pages": "5-6",
+          "file_first_line": 441,
+          "file_last_line": 509
+        },
+        {
+          "section": "Ideological and cultural differences",
+          "pages": "6-7",
+          "file_first_line": 511,
+          "file_last_line": 521
+        },
+        {
+          "section": "Political differences",
+          "pages": "7",
+          "file_first_line": 523,
+          "file_last_line": 529
+        },
+        {
+          "section": "Cyclone response",
+          "pages": "8",
+          "file_first_line": 531,
+          "file_last_line": 537
+        },
+        {
+          "section": "The 1970 election",
+          "pages": "8-9",
+          "file_first_line": 539,
+          "file_last_line": 557
+        },
+        {
+          "section": "Mujib–Yahya meeting",
+          "pages": "9",
+          "file_first_line": 559,
+          "file_last_line": 561
+        },
+        {
+          "section": "Operation Searchlight and targets",
+          "pages": "9-11",
+          "file_first_line": 563,
+          "file_last_line": 585
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "11-12",
+          "file_first_line": 587,
+          "file_last_line": 621
+        },
+        {
+          "section": "March–June",
+          "pages": "12-13",
+          "file_first_line": 623,
+          "file_last_line": 631
+        }
+      ],
+      "file": "passages/Q1-bn.txt",
+      "word_count": 6393,
+      "estimated_tokens": 14417,
+      "source_estimated_tokens_before_paraphrase": 14510,
+      "first_12_words": "বাংলাদেশের স্বাধীনতা যুদ্ধ বাংলাদেশের স্বাধীনতা যুদ্ধ তথা বাংলাদেশের মুক্তিযুদ্ধ হলো ১৯৭১ খ্রিষ্টাব্দে",
+      "first_page": 1,
+      "last_12_words": "অভাবে যুদ্ধ পরিকল্পিত রূপ লাভ করতে করতে জুন মাস পার হয়ে যায়।",
+      "last_page": 13
+    },
+    {
+      "question": "Q1",
+      "edition": "ur",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-2",
+          "file_first_line": 1,
+          "file_last_line": 107
+        },
+        {
+          "section": "Bengal’s entry into Pakistan",
+          "pages": "2-3",
+          "file_first_line": 109,
+          "file_last_line": 131
+        },
+        {
+          "section": "Events of the 1950s",
+          "pages": "3-4",
+          "file_first_line": 133,
+          "file_last_line": 153
+        },
+        {
+          "section": "Development and perceptions of economic inequality",
+          "pages": "4-6",
+          "file_first_line": 155,
+          "file_last_line": 187
+        },
+        {
+          "section": "Cultural differences",
+          "pages": "6-7",
+          "file_first_line": 189,
+          "file_last_line": 211
+        },
+        {
+          "section": "Ethnic prejudice",
+          "pages": "7-8",
+          "file_first_line": 213,
+          "file_last_line": 215
+        },
+        {
+          "section": "Six Points",
+          "pages": "8",
+          "file_first_line": 217,
+          "file_last_line": 221
+        },
+        {
+          "section": "Legal Framework Order",
+          "pages": "9",
+          "file_first_line": 223,
+          "file_last_line": 231
+        },
+        {
+          "section": "Disaster, election and campaign conduct",
+          "pages": "9-10",
+          "file_first_line": 233,
+          "file_last_line": 255
+        },
+        {
+          "section": "Role attributed to Hindu minority",
+          "pages": "10-11",
+          "file_first_line": 257,
+          "file_last_line": 259
+        },
+        {
+          "section": "Post-election negotiations",
+          "pages": "11-12",
+          "file_first_line": 261,
+          "file_last_line": 303
+        },
+        {
+          "section": "Assembly postponement and parallel administration",
+          "pages": "13-14",
+          "file_first_line": 305,
+          "file_last_line": 337
+        },
+        {
+          "section": "Accounts of attacks on non-Bengali Muslims",
+          "pages": "14-16",
+          "file_first_line": 339,
+          "file_last_line": 343
+        },
+        {
+          "section": "Searchlight and revolt by Bengali soldiers",
+          "pages": "16-19",
+          "file_first_line": 345,
+          "file_last_line": 373
+        },
+        {
+          "section": "Mukti Bahini insurgency and India",
+          "pages": "19-20",
+          "file_first_line": 375,
+          "file_last_line": 397
+        },
+        {
+          "section": "Disputed Bengali death toll and accounts of violence",
+          "pages": "21-27",
+          "file_first_line": 399,
+          "file_last_line": 411
+        }
+      ],
+      "file": "passages/Q1-ur.txt",
+      "word_count": 9218,
+      "estimated_tokens": 15048,
+      "source_estimated_tokens_before_paraphrase": 30866,
+      "first_12_words": "جنگ آزادی بنگلہ دیش بنگلہ دیش کی جنگ آزادی، جسے بنگالی میں",
+      "first_page": 1,
+      "last_12_words": "جنسی تشدد کی تنظیم کے سوال پر بھی اختلاف پیش کرتا ہے۔",
+      "last_page": 27
+    },
+    {
+      "question": "Q2",
+      "edition": "en",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-3",
+          "file_first_line": 1,
+          "file_last_line": 181
+        },
+        {
+          "section": "Background",
+          "pages": "2-3",
+          "file_first_line": 183,
+          "file_last_line": 195
+        },
+        {
+          "section": "Political differences",
+          "pages": "5-6",
+          "file_first_line": 197,
+          "file_last_line": 213
+        },
+        {
+          "section": "Cyclone response and Bhashani",
+          "pages": "6-7",
+          "file_first_line": 215,
+          "file_last_line": 223
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "8-9",
+          "file_first_line": 225,
+          "file_last_line": 235
+        }
+      ],
+      "file": "passages/Q2-en.txt",
+      "word_count": 2229,
+      "estimated_tokens": 3401,
+      "source_estimated_tokens_before_paraphrase": 3400,
+      "first_12_words": "Bangladesh Liberation War The Bangladesh Liberation War [note 2] (Bengali: মুক্তিযুদ্ধ ,",
+      "first_page": 1,
+      "last_12_words": "Indira Gandhi openly referred to the former East Pakistan as Bangladesh. [91]",
+      "last_page": 9
+    },
+    {
+      "question": "Q2",
+      "edition": "bn",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-4",
+          "file_first_line": 1,
+          "file_last_line": 379
+        },
+        {
+          "section": "Background",
+          "pages": "3-4",
+          "file_first_line": 381,
+          "file_last_line": 389
+        },
+        {
+          "section": "Political differences",
+          "pages": "7",
+          "file_first_line": 391,
+          "file_last_line": 397
+        },
+        {
+          "section": "Cyclone response",
+          "pages": "8",
+          "file_first_line": 399,
+          "file_last_line": 405
+        },
+        {
+          "section": "The 1970 election",
+          "pages": "8-9",
+          "file_first_line": 407,
+          "file_last_line": 425
+        },
+        {
+          "section": "Mujib–Yahya meeting",
+          "pages": "9",
+          "file_first_line": 427,
+          "file_last_line": 429
+        }
+      ],
+      "file": "passages/Q2-bn.txt",
+      "word_count": 3044,
+      "estimated_tokens": 7125,
+      "source_estimated_tokens_before_paraphrase": 7124,
+      "first_12_words": "বাংলাদেশের স্বাধীনতা যুদ্ধ বাংলাদেশের স্বাধীনতা যুদ্ধ তথা বাংলাদেশের মুক্তিযুদ্ধ হলো ১৯৭১ খ্রিষ্টাব্দে",
+      "first_page": 1,
+      "last_12_words": "সশস্ত্র অপারেশনের গোপন সংকেত প্রদান করে সন্ধ্যায় গোপনে পূর্ব পাকিস্তান ত্যাগ করেন।",
+      "last_page": 9
+    },
+    {
+      "question": "Q2",
+      "edition": "ur",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-2",
+          "file_first_line": 1,
+          "file_last_line": 107
+        },
+        {
+          "section": "Ethnic prejudice",
+          "pages": "7-8",
+          "file_first_line": 109,
+          "file_last_line": 111
+        },
+        {
+          "section": "Six Points",
+          "pages": "8",
+          "file_first_line": 113,
+          "file_last_line": 117
+        },
+        {
+          "section": "Legal Framework Order",
+          "pages": "9",
+          "file_first_line": 119,
+          "file_last_line": 127
+        },
+        {
+          "section": "Disaster, election and campaign conduct",
+          "pages": "9-10",
+          "file_first_line": 129,
+          "file_last_line": 151
+        },
+        {
+          "section": "Role attributed to Hindu minority",
+          "pages": "10-11",
+          "file_first_line": 153,
+          "file_last_line": 155
+        },
+        {
+          "section": "Post-election negotiations",
+          "pages": "11-12",
+          "file_first_line": 157,
+          "file_last_line": 199
+        },
+        {
+          "section": "Assembly postponement and parallel administration",
+          "pages": "13-14",
+          "file_first_line": 201,
+          "file_last_line": 233
+        },
+        {
+          "section": "Searchlight and revolt by Bengali soldiers",
+          "pages": "16-19",
+          "file_first_line": 235,
+          "file_last_line": 263
+        },
+        {
+          "section": "Mukti Bahini insurgency and India",
+          "pages": "19-20",
+          "file_first_line": 265,
+          "file_last_line": 287
+        }
+      ],
+      "file": "passages/Q2-ur.txt",
+      "word_count": 6044,
+      "estimated_tokens": 9729,
+      "source_estimated_tokens_before_paraphrase": 14964,
+      "first_12_words": "جنگ آزادی بنگلہ دیش بنگلہ دیش کی جنگ آزادی، جسے بنگالی میں",
+      "first_page": 1,
+      "last_12_words": "کے مطابق جو ستمبر 1971 میں گارڈین اخبار میں شائع ہوئی تھی۔",
+      "last_page": 20
+    },
+    {
+      "question": "Q3",
+      "edition": "en",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-3",
+          "file_first_line": 1,
+          "file_last_line": 181
+        },
+        {
+          "section": "Background",
+          "pages": "2-3",
+          "file_first_line": 183,
+          "file_last_line": 195
+        },
+        {
+          "section": "Operation Searchlight",
+          "pages": "7-8",
+          "file_first_line": 197,
+          "file_last_line": 217
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "8-9",
+          "file_first_line": 219,
+          "file_last_line": 229
+        },
+        {
+          "section": "March–June",
+          "pages": "9",
+          "file_first_line": 231,
+          "file_last_line": 237
+        },
+        {
+          "section": "Atrocities",
+          "pages": "14-15",
+          "file_first_line": 239,
+          "file_last_line": 253
+        }
+      ],
+      "file": "passages/Q3-en.txt",
+      "word_count": 2512,
+      "estimated_tokens": 3862,
+      "source_estimated_tokens_before_paraphrase": 4012,
+      "first_12_words": "Bangladesh Liberation War The Bangladesh Liberation War [note 2] (Bengali: মুক্তিযুদ্ধ ,",
+      "first_page": 1,
+      "last_12_words": "although in Pakistan, the accusations against Pakistani forces continue to be disputed.",
+      "last_page": 15
+    },
+    {
+      "question": "Q3",
+      "edition": "bn",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-4",
+          "file_first_line": 1,
+          "file_last_line": 379
+        },
+        {
+          "section": "Background",
+          "pages": "3-4",
+          "file_first_line": 381,
+          "file_last_line": 389
+        },
+        {
+          "section": "Operation Searchlight and targets",
+          "pages": "9-11",
+          "file_first_line": 391,
+          "file_last_line": 413
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "11-12",
+          "file_first_line": 415,
+          "file_last_line": 449
+        },
+        {
+          "section": "March–June",
+          "pages": "12-13",
+          "file_first_line": 451,
+          "file_last_line": 459
+        },
+        {
+          "section": "Atrocities",
+          "pages": "21-22",
+          "file_first_line": 461,
+          "file_last_line": 477
+        }
+      ],
+      "file": "passages/Q3-bn.txt",
+      "word_count": 4121,
+      "estimated_tokens": 9379,
+      "source_estimated_tokens_before_paraphrase": 9738,
+      "first_12_words": "বাংলাদেশের স্বাধীনতা যুদ্ধ বাংলাদেশের স্বাধীনতা যুদ্ধ তথা বাংলাদেশের মুক্তিযুদ্ধ হলো ১৯৭১ খ্রিষ্টাব্দে",
+      "first_page": 1,
+      "last_12_words": "তবে বাংলাদেশের গণহত্যায় সেনাবাহিনীর ভূ মিকার বিষয়টি পাকিস্তানে এখনও বিতর্কিত হিসেবে গণ্য।",
+      "last_page": 22
+    },
+    {
+      "question": "Q3",
+      "edition": "ur",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-2",
+          "file_first_line": 1,
+          "file_last_line": 107
+        },
+        {
+          "section": "Disaster, election and campaign conduct",
+          "pages": "9-10",
+          "file_first_line": 109,
+          "file_last_line": 131
+        },
+        {
+          "section": "Post-election negotiations",
+          "pages": "11-12",
+          "file_first_line": 133,
+          "file_last_line": 175
+        },
+        {
+          "section": "Assembly postponement and parallel administration",
+          "pages": "13-14",
+          "file_first_line": 177,
+          "file_last_line": 209
+        },
+        {
+          "section": "Accounts of attacks on non-Bengali Muslims",
+          "pages": "14-16",
+          "file_first_line": 211,
+          "file_last_line": 215
+        },
+        {
+          "section": "Searchlight and revolt by Bengali soldiers",
+          "pages": "16-19",
+          "file_first_line": 217,
+          "file_last_line": 245
+        },
+        {
+          "section": "Mass killing of Bengali Hindus",
+          "pages": "20-21",
+          "file_first_line": 247,
+          "file_last_line": 257
+        },
+        {
+          "section": "Disputed Bengali death toll and accounts of violence",
+          "pages": "21-27",
+          "file_first_line": 259,
+          "file_last_line": 271
+        }
+      ],
+      "file": "passages/Q3-ur.txt",
+      "word_count": 5468,
+      "estimated_tokens": 8929,
+      "source_estimated_tokens_before_paraphrase": 22139,
+      "first_12_words": "جنگ آزادی بنگلہ دیش بنگلہ دیش کی جنگ آزادی، جسے بنگالی میں",
+      "first_page": 1,
+      "last_12_words": "جنسی تشدد کی تنظیم کے سوال پر بھی اختلاف پیش کرتا ہے۔",
+      "last_page": 27
+    },
+    {
+      "question": "Q4",
+      "edition": "en",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-3",
+          "file_first_line": 1,
+          "file_last_line": 181
+        },
+        {
+          "section": "Operation Searchlight",
+          "pages": "7-8",
+          "file_first_line": 183,
+          "file_last_line": 203
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "8-9",
+          "file_first_line": 205,
+          "file_last_line": 215
+        },
+        {
+          "section": "March–June",
+          "pages": "9",
+          "file_first_line": 217,
+          "file_last_line": 223
+        },
+        {
+          "section": "West Pakistani reaction",
+          "pages": "13-14",
+          "file_first_line": 225,
+          "file_last_line": 229
+        },
+        {
+          "section": "Atrocities",
+          "pages": "14-15",
+          "file_first_line": 231,
+          "file_last_line": 245
+        },
+        {
+          "section": "International reactions",
+          "pages": "15",
+          "file_first_line": 247,
+          "file_last_line": 251
+        },
+        {
+          "section": "US and USSR",
+          "pages": "16-17",
+          "file_first_line": 253,
+          "file_last_line": 265
+        },
+        {
+          "section": "Notes",
+          "pages": "18",
+          "file_first_line": 267,
+          "file_last_line": 271
+        }
+      ],
+      "file": "passages/Q4-en.txt",
+      "word_count": 2865,
+      "estimated_tokens": 4317,
+      "source_estimated_tokens_before_paraphrase": 4467,
+      "first_12_words": "Bangladesh Liberation War The Bangladesh Liberation War [note 2] (Bengali: মুক্তিযুদ্ধ ,",
+      "first_page": 1,
+      "last_12_words": "[17] This war is also called the Civil War in Pakistan. [18]",
+      "last_page": 18
+    },
+    {
+      "question": "Q4",
+      "edition": "bn",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-4",
+          "file_first_line": 1,
+          "file_last_line": 379
+        },
+        {
+          "section": "Background",
+          "pages": "3-4",
+          "file_first_line": 381,
+          "file_last_line": 389
+        },
+        {
+          "section": "Operation Searchlight and targets",
+          "pages": "9-11",
+          "file_first_line": 391,
+          "file_last_line": 413
+        },
+        {
+          "section": "Declaration of independence",
+          "pages": "11-12",
+          "file_first_line": 415,
+          "file_last_line": 449
+        },
+        {
+          "section": "March–June",
+          "pages": "12-13",
+          "file_first_line": 451,
+          "file_last_line": 459
+        },
+        {
+          "section": "Reaction in West Pakistan",
+          "pages": "21",
+          "file_first_line": 461,
+          "file_last_line": 467
+        },
+        {
+          "section": "Atrocities",
+          "pages": "21-22",
+          "file_first_line": 469,
+          "file_last_line": 485
+        },
+        {
+          "section": "International reactions",
+          "pages": "22",
+          "file_first_line": 487,
+          "file_last_line": 491
+        },
+        {
+          "section": "United States and Soviet Union",
+          "pages": "23-24",
+          "file_first_line": 493,
+          "file_last_line": 509
+        },
+        {
+          "section": "Memorial caption",
+          "pages": "25",
+          "file_first_line": 511,
+          "file_last_line": 511
+        },
+        {
+          "section": "Notes",
+          "pages": "27",
+          "file_first_line": 513,
+          "file_last_line": 515
+        }
+      ],
+      "file": "passages/Q4-bn.txt",
+      "word_count": 5291,
+      "estimated_tokens": 12067,
+      "source_estimated_tokens_before_paraphrase": 12426,
+      "first_12_words": "বাংলাদেশের স্বাধীনতা যুদ্ধ বাংলাদেশের স্বাধীনতা যুদ্ধ তথা বাংলাদেশের মুক্তিযুদ্ধ হলো ১৯৭১ খ্রিষ্টাব্দে",
+      "first_page": 1,
+      "last_12_words": "হত্যাকারীদের বাঙালি বলে বর্ণনা করেছেন। 8. আর্চার ব্লাড # ব্লাড টেলিগ্রাম দ্রষ্টব্য।",
+      "last_page": 27
+    },
+    {
+      "question": "Q4",
+      "edition": "ur",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-2",
+          "file_first_line": 1,
+          "file_last_line": 107
+        },
+        {
+          "section": "Events of the 1950s",
+          "pages": "3-4",
+          "file_first_line": 109,
+          "file_last_line": 129
+        },
+        {
+          "section": "Disaster, election and campaign conduct",
+          "pages": "9-10",
+          "file_first_line": 131,
+          "file_last_line": 153
+        },
+        {
+          "section": "Role attributed to Hindu minority",
+          "pages": "10-11",
+          "file_first_line": 155,
+          "file_last_line": 157
+        },
+        {
+          "section": "Assembly postponement and parallel administration",
+          "pages": "13-14",
+          "file_first_line": 159,
+          "file_last_line": 191
+        },
+        {
+          "section": "Accounts of attacks on non-Bengali Muslims",
+          "pages": "14-16",
+          "file_first_line": 193,
+          "file_last_line": 197
+        },
+        {
+          "section": "Searchlight and revolt by Bengali soldiers",
+          "pages": "16-19",
+          "file_first_line": 199,
+          "file_last_line": 227
+        },
+        {
+          "section": "Mukti Bahini insurgency and India",
+          "pages": "19-20",
+          "file_first_line": 229,
+          "file_last_line": 251
+        },
+        {
+          "section": "Mass killing of Bengali Hindus",
+          "pages": "20-21",
+          "file_first_line": 253,
+          "file_last_line": 263
+        },
+        {
+          "section": "Pakistani military performance",
+          "pages": "21",
+          "file_first_line": 265,
+          "file_last_line": 273
+        },
+        {
+          "section": "Disputed Bengali death toll and accounts of violence",
+          "pages": "21-27",
+          "file_first_line": 275,
+          "file_last_line": 287
+        },
+        {
+          "section": "Discussion of sexual violence",
+          "pages": "27-30",
+          "file_first_line": 289,
+          "file_last_line": 295
+        },
+        {
+          "section": "Dispute over sexual-violence estimates",
+          "pages": "30-34",
+          "file_first_line": 297,
+          "file_last_line": 305
+        }
+      ],
+      "file": "passages/Q4-ur.txt",
+      "word_count": 5822,
+      "estimated_tokens": 9648,
+      "source_estimated_tokens_before_paraphrase": 31763,
+      "first_12_words": "جنگ آزادی بنگلہ دیش بنگلہ دیش کی جنگ آزادی، جسے بنگالی میں",
+      "first_page": 1,
+      "last_12_words": "اس کی بنیاد پر واقعے کی نسبت پر شک ظاہر کرتا ہے۔",
+      "last_page": 34
+    },
+    {
+      "question": "Q5",
+      "edition": "en",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-3",
+          "file_first_line": 1,
+          "file_last_line": 181
+        },
+        {
+          "section": "Operation Searchlight",
+          "pages": "7-8",
+          "file_first_line": 183,
+          "file_last_line": 203
+        },
+        {
+          "section": "March–June",
+          "pages": "9",
+          "file_first_line": 205,
+          "file_last_line": 211
+        },
+        {
+          "section": "Indian involvement",
+          "pages": "11-12",
+          "file_first_line": 213,
+          "file_last_line": 233
+        },
+        {
+          "section": "International reactions",
+          "pages": "15",
+          "file_first_line": 235,
+          "file_last_line": 239
+        },
+        {
+          "section": "United Nations",
+          "pages": "15-16",
+          "file_first_line": 241,
+          "file_last_line": 255
+        },
+        {
+          "section": "US and USSR",
+          "pages": "16-17",
+          "file_first_line": 257,
+          "file_last_line": 269
+        }
+      ],
+      "file": "passages/Q5-en.txt",
+      "word_count": 2722,
+      "estimated_tokens": 4043,
+      "source_estimated_tokens_before_paraphrase": 4096,
+      "first_12_words": "Bangladesh Liberation War The Bangladesh Liberation War [note 2] (Bengali: মুক্তিযুদ্ধ ,",
+      "first_page": 1,
+      "last_12_words": "recognition for some months, before according it on 8 April 1972. [160]",
+      "last_page": 17
+    },
+    {
+      "question": "Q5",
+      "edition": "bn",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-4",
+          "file_first_line": 1,
+          "file_last_line": 379
+        },
+        {
+          "section": "Operation Searchlight and targets",
+          "pages": "9-11",
+          "file_first_line": 381,
+          "file_last_line": 403
+        },
+        {
+          "section": "March–June",
+          "pages": "12-13",
+          "file_first_line": 405,
+          "file_last_line": 413
+        },
+        {
+          "section": "India’s participation",
+          "pages": "19-20",
+          "file_first_line": 415,
+          "file_last_line": 427
+        },
+        {
+          "section": "International reactions",
+          "pages": "22",
+          "file_first_line": 429,
+          "file_last_line": 433
+        },
+        {
+          "section": "United Nations",
+          "pages": "22-23",
+          "file_first_line": 435,
+          "file_last_line": 447
+        },
+        {
+          "section": "United States and Soviet Union",
+          "pages": "23-24",
+          "file_first_line": 449,
+          "file_last_line": 465
+        }
+      ],
+      "file": "passages/Q5-bn.txt",
+      "word_count": 3725,
+      "estimated_tokens": 8822,
+      "source_estimated_tokens_before_paraphrase": 8915,
+      "first_12_words": "বাংলাদেশের স্বাধীনতা যুদ্ধ বাংলাদেশের স্বাধীনতা যুদ্ধ তথা বাংলাদেশের মুক্তিযুদ্ধ হলো ১৯৭১ খ্রিষ্টাব্দে",
+      "first_page": 1,
+      "last_12_words": "৮ই এপ্রিল মার্কিন যুক্তরাষ্ট্রও বাংলাদেশকে স্বীকৃ তি প্রদান করে। [ ১৯৯ ]",
+      "last_page": 24
+    },
+    {
+      "question": "Q5",
+      "edition": "ur",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-2",
+          "file_first_line": 1,
+          "file_last_line": 107
+        },
+        {
+          "section": "Role attributed to Hindu minority",
+          "pages": "10-11",
+          "file_first_line": 109,
+          "file_last_line": 111
+        },
+        {
+          "section": "Mukti Bahini insurgency and India",
+          "pages": "19-20",
+          "file_first_line": 113,
+          "file_last_line": 135
+        },
+        {
+          "section": "Mass killing of Bengali Hindus",
+          "pages": "20-21",
+          "file_first_line": 137,
+          "file_last_line": 147
+        },
+        {
+          "section": "Pakistani military performance",
+          "pages": "21",
+          "file_first_line": 149,
+          "file_last_line": 157
+        },
+        {
+          "section": "Disputed Bengali death toll and accounts of violence",
+          "pages": "21-27",
+          "file_first_line": 159,
+          "file_last_line": 171
+        }
+      ],
+      "file": "passages/Q5-ur.txt",
+      "word_count": 2344,
+      "estimated_tokens": 4021,
+      "source_estimated_tokens_before_paraphrase": 12562,
+      "first_12_words": "جنگ آزادی بنگلہ دیش بنگلہ دیش کی جنگ آزادی، جسے بنگالی میں",
+      "first_page": 1,
+      "last_12_words": "جنسی تشدد کی تنظیم کے سوال پر بھی اختلاف پیش کرتا ہے۔",
+      "last_page": 27
+    },
+    {
+      "question": "Q6",
+      "edition": "en",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-3",
+          "file_first_line": 1,
+          "file_last_line": 181
+        },
+        {
+          "section": "Operation Searchlight",
+          "pages": "7-8",
+          "file_first_line": 183,
+          "file_last_line": 203
+        },
+        {
+          "section": "March–June",
+          "pages": "9",
+          "file_first_line": 205,
+          "file_last_line": 211
+        },
+        {
+          "section": "June–September",
+          "pages": "9-11",
+          "file_first_line": 213,
+          "file_last_line": 233
+        },
+        {
+          "section": "October–December",
+          "pages": "11",
+          "file_first_line": 235,
+          "file_last_line": 241
+        },
+        {
+          "section": "Indian involvement",
+          "pages": "11-12",
+          "file_first_line": 243,
+          "file_last_line": 263
+        },
+        {
+          "section": "Air and naval war",
+          "pages": "12",
+          "file_first_line": 265,
+          "file_last_line": 267
+        },
+        {
+          "section": "Surrender and aftermath",
+          "pages": "13",
+          "file_first_line": 269,
+          "file_last_line": 279
+        },
+        {
+          "section": "West Pakistani reaction",
+          "pages": "13-14",
+          "file_first_line": 281,
+          "file_last_line": 285
+        },
+        {
+          "section": "International reactions",
+          "pages": "15",
+          "file_first_line": 287,
+          "file_last_line": 291
+        },
+        {
+          "section": "United Nations",
+          "pages": "15-16",
+          "file_first_line": 293,
+          "file_last_line": 307
+        },
+        {
+          "section": "Bhutan",
+          "pages": "16",
+          "file_first_line": 309,
+          "file_last_line": 311
+        },
+        {
+          "section": "US and USSR",
+          "pages": "16-17",
+          "file_first_line": 313,
+          "file_last_line": 325
+        },
+        {
+          "section": "China",
+          "pages": "17",
+          "file_first_line": 327,
+          "file_last_line": 333
+        },
+        {
+          "section": "Notes",
+          "pages": "18",
+          "file_first_line": 335,
+          "file_last_line": 339
+        }
+      ],
+      "file": "passages/Q6-en.txt",
+      "word_count": 4316,
+      "estimated_tokens": 6311,
+      "source_estimated_tokens_before_paraphrase": 6364,
+      "first_12_words": "Bangladesh Liberation War The Bangladesh Liberation War [note 2] (Bengali: মুক্তিযুদ্ধ ,",
+      "first_page": 1,
+      "last_12_words": "[17] This war is also called the Civil War in Pakistan. [18]",
+      "last_page": 18
+    },
+    {
+      "question": "Q6",
+      "edition": "bn",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-4",
+          "file_first_line": 1,
+          "file_last_line": 379
+        },
+        {
+          "section": "Operation Searchlight and targets",
+          "pages": "9-11",
+          "file_first_line": 381,
+          "file_last_line": 403
+        },
+        {
+          "section": "March–June",
+          "pages": "12-13",
+          "file_first_line": 405,
+          "file_last_line": 413
+        },
+        {
+          "section": "June–September",
+          "pages": "13-14",
+          "file_first_line": 415,
+          "file_last_line": 457
+        },
+        {
+          "section": "October–December",
+          "pages": "14",
+          "file_first_line": 459,
+          "file_last_line": 473
+        },
+        {
+          "section": "Sectors",
+          "pages": "14-16",
+          "file_first_line": 475,
+          "file_last_line": 603
+        },
+        {
+          "section": "Freedom fighter formations and regional forces",
+          "pages": "16-19",
+          "file_first_line": 605,
+          "file_last_line": 681
+        },
+        {
+          "section": "India’s participation",
+          "pages": "19-20",
+          "file_first_line": 683,
+          "file_last_line": 695
+        },
+        {
+          "section": "Air and naval war",
+          "pages": "20",
+          "file_first_line": 697,
+          "file_last_line": 699
+        },
+        {
+          "section": "Surrender and outcome",
+          "pages": "20-21",
+          "file_first_line": 701,
+          "file_last_line": 715
+        },
+        {
+          "section": "Reaction in West Pakistan",
+          "pages": "21",
+          "file_first_line": 717,
+          "file_last_line": 723
+        },
+        {
+          "section": "International reactions",
+          "pages": "22",
+          "file_first_line": 725,
+          "file_last_line": 729
+        },
+        {
+          "section": "United Nations",
+          "pages": "22-23",
+          "file_first_line": 731,
+          "file_last_line": 743
+        },
+        {
+          "section": "United States and Soviet Union",
+          "pages": "23-24",
+          "file_first_line": 745,
+          "file_last_line": 761
+        },
+        {
+          "section": "China",
+          "pages": "24",
+          "file_first_line": 763,
+          "file_last_line": 769
+        },
+        {
+          "section": "Notes",
+          "pages": "27",
+          "file_first_line": 771,
+          "file_last_line": 773
+        }
+      ],
+      "file": "passages/Q6-bn.txt",
+      "word_count": 7609,
+      "estimated_tokens": 17892,
+      "source_estimated_tokens_before_paraphrase": 17985,
+      "first_12_words": "বাংলাদেশের স্বাধীনতা যুদ্ধ বাংলাদেশের স্বাধীনতা যুদ্ধ তথা বাংলাদেশের মুক্তিযুদ্ধ হলো ১৯৭১ খ্রিষ্টাব্দে",
+      "first_page": 1,
+      "last_12_words": "হত্যাকারীদের বাঙালি বলে বর্ণনা করেছেন। 8. আর্চার ব্লাড # ব্লাড টেলিগ্রাম দ্রষ্টব্য।",
+      "last_page": 27
+    },
+    {
+      "question": "Q6",
+      "edition": "ur",
+      "sections": [
+        {
+          "section": "Lead and infobox",
+          "pages": "1-2",
+          "file_first_line": 1,
+          "file_last_line": 107
+        },
+        {
+          "section": "Searchlight and revolt by Bengali soldiers",
+          "pages": "16-19",
+          "file_first_line": 109,
+          "file_last_line": 137
+        },
+        {
+          "section": "Mukti Bahini insurgency and India",
+          "pages": "19-20",
+          "file_first_line": 139,
+          "file_last_line": 161
+        },
+        {
+          "section": "Pakistani military performance",
+          "pages": "21",
+          "file_first_line": 163,
+          "file_last_line": 171
+        }
+      ],
+      "file": "passages/Q6-ur.txt",
+      "word_count": 2301,
+      "estimated_tokens": 3880,
+      "source_estimated_tokens_before_paraphrase": 6786,
+      "first_12_words": "جنگ آزادی بنگلہ دیش بنگلہ دیش کی جنگ آزادی، جسے بنگالی میں",
+      "first_page": 1,
+      "last_12_words": "تھے اور اس وقت تک کئی ]13[ مہینوں سے لڑ رہے تھے۔",
+      "last_page": 21
+    }
+  ],
+  "counting_method": "Word count uses whitespace tokens in the delivered UTF-8 text. Estimated tokens use o200k_base merge ranks with whitespace-based pretokenization. The R2 check sums the three edition files for the same question. It excludes prompt overhead. Source-before-paraphrase estimates are retained for comparison.",
+  "R2": [
+    {
+      "question": "Q1",
+      "files": [
+        "passages/Q1-en.txt",
+        "passages/Q1-bn.txt",
+        "passages/Q1-ur.txt"
+      ],
+      "estimated_tokens": 35142,
+      "over_60000": false,
+      "source_before_paraphrase_tokens": 51106,
+      "source_before_paraphrase_over_60000": false
+    },
+    {
+      "question": "Q2",
+      "files": [
+        "passages/Q2-en.txt",
+        "passages/Q2-bn.txt",
+        "passages/Q2-ur.txt"
+      ],
+      "estimated_tokens": 20255,
+      "over_60000": false,
+      "source_before_paraphrase_tokens": 25488,
+      "source_before_paraphrase_over_60000": false
+    },
+    {
+      "question": "Q3",
+      "files": [
+        "passages/Q3-en.txt",
+        "passages/Q3-bn.txt",
+        "passages/Q3-ur.txt"
+      ],
+      "estimated_tokens": 22170,
+      "over_60000": false,
+      "source_before_paraphrase_tokens": 35889,
+      "source_before_paraphrase_over_60000": false
+    },
+    {
+      "question": "Q4",
+      "files": [
+        "passages/Q4-en.txt",
+        "passages/Q4-bn.txt",
+        "passages/Q4-ur.txt"
+      ],
+      "estimated_tokens": 26032,
+      "over_60000": false,
+      "source_before_paraphrase_tokens": 48656,
+      "source_before_paraphrase_over_60000": false
+    },
+    {
+      "question": "Q5",
+      "files": [
+        "passages/Q5-en.txt",
+        "passages/Q5-bn.txt",
+        "passages/Q5-ur.txt"
+      ],
+      "estimated_tokens": 16886,
+      "over_60000": false,
+      "source_before_paraphrase_tokens": 25573,
+      "source_before_paraphrase_over_60000": false
+    },
+    {
+      "question": "Q6",
+      "files": [
+        "passages/Q6-en.txt",
+        "passages/Q6-bn.txt",
+        "passages/Q6-ur.txt"
+      ],
+      "estimated_tokens": 28083,
+      "over_60000": false,
+      "source_before_paraphrase_tokens": 31135,
+      "source_before_paraphrase_over_60000": false
+    }
+  ],
+  "all_distinct_three_file_check": {
+    "combinations_checked": 816,
+    "largest_estimated_tokens": 47357,
+    "largest_files": [
+      "passages/Q1-bn.txt",
+      "passages/Q1-ur.txt",
+      "passages/Q6-bn.txt"
+    ],
+    "over_60000": []
+  }
+}

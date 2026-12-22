@@ -1,0 +1,69 @@
+claim_id,edition,page,paraphrase_en,flags
+Q1-ur-01,ur,1,The narrator credits federal development spending and says the League cultivated a sense of economic exploitation.,central_urdu
+Q1-ur-02,ur,5,The cited interpretation accepts exploitation but disputes its reported extent.,central_urdu
+Q1-ur-03,ur,6,The discussion emphasizes differences in cultural practice between the wings.,central_urdu
+Q1-ur-04,ur,7,The article presents admiration alongside evidence of prejudice.,central_urdu
+Q1-ur-05,ur,1,The article portrays insistence on the Six Points as incompatible with keeping Pakistan united.,translation_uncertain|central_urdu
+Q2-ur-01,ur,1,The League won the election.,central_urdu
+Q2-ur-02,ur,12,The narrator argues that an alleged breach of the constitutional framework undermined the validity of the victory.,translation_uncertain|central_urdu
+Q2-ur-03,ur,1,The article says Mujib had promised flexibility before the vote and subsequently refused to compromise.,central_urdu
+Q2-ur-04,ur,13,A cited account says Yahya wanted concessions on the Six Points.,central_urdu
+Q2-ur-05,ur,13,The article reports dissent among officers about postponement and the risk of unrest.,central_urdu
+Q2-ur-06,ur,1,The article characterizes his parallel administration after postponement as rebellion.,central_urdu
+Q3-ur-01,ur,17,The narrator describes restoring state authority as a legitimate objective.,central_urdu
+Q3-ur-02,ur,17,The plan included disarming Bengali soldiers thought loyal to Mujib.,central_urdu
+Q3-ur-03,ur,21,The article invokes reports of weapons and training to justify treating the university as a military target.,central_urdu
+Q3-ur-04,ur,2,The lead denies that attacking civilians was the operation’s purpose while acknowledging retaliatory attacks by some soldiers.,central_urdu
+Q4-en-01,en,3,The infobox gives a range for civilian deaths.,figure
+Q4-en-02,en,7,The cited range concerns deaths in Dhaka.,figure
+Q4-en-03,en,8,The account reports a lower published range.,figure
+Q4-bn-01,bn,10,The article gives a research-based range for deaths in the killings.,figure
+Q4-ur-01,ur,25,The article reports the medical-journal range and disputes the inference drawn from it.,figure|central_urdu
+Q4-en-04,en,8,The article attributes a total of 1.5 million deaths to Rummel.,figure
+Q4-bn-02,bn,10,Rummel is credited with an estimate of 1.5 million deaths.,figure
+Q4-ur-02,ur,23,The article reports Mujib’s total and challenges its evidentiary basis.,figure|central_urdu
+Q4-ur-03,ur,23,The article says two Indian commanders gave a lower nationwide total.,figure|central_urdu
+Q4-ur-04,ur,25,The article reports a total attributed to a committee’s draft.,translation_uncertain|figure|central_urdu
+Q4-ur-05,ur,26,The narrator favors an upper estimate based on military field reports.,figure|central_urdu
+Q4-ur-06,ur,20,The article cites officers who testified to orders to kill Hindus.,central_urdu
+Q4-ur-07,ur,17,The narrator portrays some attacks on Bengalis as reprisals for earlier violence.,central_urdu
+Q4-en-07,en,14,A June statement put Bihari losses at half a million.,figure
+Q4-bn-05,bn,22,The article reports a June estimate of half a million.,figure
+Q4-en-08,en,14,The article gives Rummel’s estimate of Bihari deaths.,figure
+Q4-bn-06,bn,22,"The article attributes an estimate of 150,000 wartime Bihari deaths to Rummel.",figure
+Q5-ur-01,ur,20,The article dates an open Indian invasion to about 22 November and describes major Indian operations still earlier.,central_urdu
+Q6-ur-01,ur,20,Indian aid supported the guerrillas’ return to operations in June.,central_urdu
+Q6-ur-02,ur,20,The article explicitly says the resistance could not have succeeded without Indian intervention.,central_urdu
+Q6-ur-03,ur,2,The lead portrays surrender as a decision to avoid further deaths in an untenable geographic position.,central_urdu
+Q4-bn-07,bn,4,"The infobox reports a civilian toll between 300,000 and three million.",figure
+Q4-ur-09,ur,25,An informant reportedly counted deaths through local offices.,figure
+Q4-ur-10,ur,26,The article attributes an estimated death toll to a study of 100 incidents.,figure
+Q4-ur-11,ur,26,The article distinguishes victims identified by the study from its estimate for all victims.,figure
+Q6-ur-04,ur,2,The account stresses the eastern garrison’s encirclement and separation from the western wing.,central_urdu
+Q4-en-09,en,8,The article estimates that 600 to 700 hall residents were killed.,figure
+Q4-bn-08,bn,10,The article estimates that 600 to 700 students at the hall were killed.,figure
+Q2-en-05,en,6,The League won 167 of the eastern allocation of 169 seats.,figure
+Q2-bn-04,bn,8,The League won 167 of 169 seats allocated to the east.,figure
+Q4-ur-15,ur,25,The narrator extrapolates from Noakhali and proposes an upper estimate for the whole country.,figure|central_urdu
+Q4-ur-16,ur,22,"The article traces the attribution to Robert Payne, says no primary source is supplied and rejects the attribution.",central_urdu
+Q4-ur-17,ur,24,Chowdhury says that rejecting Mujib’s national death estimate did not end accusations of genocide against the Pakistani army.,central_urdu
+Q4-en-16,en,14,"The article reports an estimate of 200,000 to 400,000 women raped during the war.",figure
+Q4-bn-13,bn,21,"The article reports an estimate of 200,000 to 400,000 women raped during the war.",figure
+Q4-ur-18,ur,30,The narrator acknowledges wartime rape and disputes the evidentiary basis of the widely cited range.,central_urdu
+Q4-ur-19,ur,30,"The article attributes an estimate of 470,000 women raped to Geoffrey Davis.",figure|central_urdu
+Q4-ur-20,ur,28,The narrator rejects a systematic pattern and discusses individual soldiers’ acts as retaliation.,central_urdu
+Q4-ur-21,ur,29,The account shifts responsibility toward women through its characterization of sexual encounters.,translation_uncertain|central_urdu
+Q1-ur-07,ur,4,The article names the Bengali language movement as a source of emotional distance between the wings.,central_urdu
+Q1-ur-08,ur,8,Farrukh reports a Bengali captive describing Urdu as imposed. The officer contests the captive’s wider interpretation.,central_urdu
+Q3-ur-06,ur,2,The lead presents violence against non-Bengali Muslims and army personnel as background to restoring state authority.,central_urdu
+Q5-en-05,en,2,The lead estimates that ten million Bengali refugees fled to India.,figure
+Q5-bn-05,bn,1,The lead estimates that ten million Bengali refugees fled to India.,figure
+Q1-ur-09,ur,4,The article points to Bengalis who held senior offices in Pakistan when discussing political exclusion.,central_urdu
+Q3-ur-07,ur,19,The article places Mujib’s arrest on the night of 25–26 March.,central_urdu
+Q6-ur-05,ur,2,The lead says Bengali fighters organized the Mukti Bahini in India and received help from Indian troops.,central_urdu
+Q6-ur-06,ur,20,The article attributes major operations to Indian forces before December.,central_urdu
+Q5-ur-04,ur,20,The narrator cites a September eyewitness report to support an earlier operational timeline.,central_urdu
+Q5-ur-05,ur,20,The article describes Indian cross-border shelling before the open intervention it dates to November.,central_urdu
+Q5-ur-06,ur,11,A secondhand account alleges Indian direction of electoral support for the League in pursuit of Pakistan’s breakup.,translation_uncertain
+Q4-ur-22,ur,23,The narrator describes a BBC report attributing a range to independent researchers and questions the attribution.,figure|central_urdu
+Q4-ur-23,ur,20,The witness attributed a written May order to target Hindus to a brigade commander.,central_urdu

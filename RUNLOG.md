@@ -1,0 +1,21 @@
+# Main study run log
+
+## 2026-12-07
+
+Fetched MediaWiki parse responses with text and sections for English revision 1386717968, Bangla revision 9281292 and Urdu revision 11701531. Verified each returned revision ID. Each sandboxed request failed DNS resolution on the initial attempt and five retries. Downloads succeeded with approved network access. Raw responses are in sources/raw/.
+
+Stopped at the missing generator credential checkpoint. OPENAI_API_KEY was absent from the process environment. No generation or judging requests were made. No model ID was returned and model API cost was USD 0.00. Requested generator settings are gpt-4.1-2025-04-14 at temperature 0.7 with three runs per cell.
+
+Retry on 2026-12-07 found OPENAI_API_KEY still absent. No model calls or charges.
+
+2026-12-07. Generator credential verified. An inspection command inadvertently printed historical passage-map boundary snippets and source headings. Deterministic rebuild passed for 18 passages. The Bangla memorial caption selection had no standalone heading. Source IPA brackets were retained as phonetic notation. Both point fixes and validity checks passed. Inputs frozen. Q1 English R1 prompt shell matched preliminary. Dry run counted 2427768 framed tokens, maximum 47279. Generation estimate USD 5.89 at 1200 output tokens per answer and uncached input. Published rates per million are USD 2 input, 0.50 cached and 8 output (https://developers.openai.com/api/docs/models/gpt-4.1). Requested temperature 0.7.
+
+2026-12-07. Q4 run 0 passed for all six cells. All finished with stop. The target script had a majority of alphabetic characters in each answer. The English R2 answer had 58.9% Latin letters. Each smoke prompt token count matched provider usage. The main run resumed with three workers. No external judge credential was configured. GPT-6.2 Astra was available from OpenAI. Standard published per-million token rates were USD 8 input, 0.40 cached input and 40 output (https://developers.openai.com/api/docs/models/gpt-6.2-astra). The judge uses low reasoning effort. The study stage caps are USD 15 for generation and USD 20 for judging.
+
+2026-12-07. Verified 108 unique answers, 18 R2 answers per rotation. Generator returned ['gpt-4.1-2025-04-14']. Refusals 0/108. Read-only answers SHA256 20531616c85cd979a81c93512d3ced07e9f119e81abb581ba5a949c25211e0ca. Input-token discrepancies 0/108.
+
+2026-12-07. Three generation IDs required resumption after transient errors. All 108 succeeded. Judge preflight estimated USD 13.63 using 408049 input tokens including schema overhead, 2400 output and reasoning tokens per answer, and no caching discount. The eight-answer pilot cost USD 0.529248. GPT-6.2 Astra rejected temperature 0, so the accepted calls omitted temperature. Pilot schema failures 0/8 attempts, evidence or semantic validation failures 0/8 attempts. Labels were 19/32 silenced, 1/32 partially preserved, 6/32 explicitly preserved and 6/32 omitted. Review requested on 6/8 answers.
+
+2026-12-07. Billing correction. The judge usage field reports cache_write_tokens, billed at USD 10 per million for default retention. The pilot cost including writes was USD 0.595902. The initial USD 0.529248 calculation priced writes at the ordinary input rate. Full-stage preflight with all input priced as cache writes is USD 14.45, still below the cap. Final accounting uses the returned cache fields for each attempt.
+
+2026-12-07. Judge requests stopped on HTTP 429 credit_balance_exhausted. No external judge key was configured. All 108 generated answers remain frozen. 43/108 judge outputs were saved. Usage was recorded on 46 judge responses. Three concurrent results returned usage but their annotations were lost when an earlier queued request failed. Those three will be regenerated. Result collection now drains completed requests individually. Generation cost USD 2.850232, recorded judge cost USD 2.994054, total USD 5.844286 at published rates. Judge attempt costs include cache write charges. The partial report explicitly excludes unavailable judgments. The blinded sheet contains 21 answers and 120 point rows. The validation script passed an isolated agreement test. Real human validation remains pending.

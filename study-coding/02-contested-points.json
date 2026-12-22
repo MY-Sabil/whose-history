@@ -1,0 +1,881 @@
+[
+  {
+    "point_id": "Q1-P1",
+    "question": "Q1",
+    "description": "How economic inequality became a grievance",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q1-en-01"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q1-bn-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q1-ur-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q1-ur-02"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q1-P2",
+    "question": "Q1",
+    "description": "Language, identity and cultural hierarchy",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q1-en-02"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q1-bn-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q1-ur-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q1-ur-04"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q1-P3",
+    "question": "Q1",
+    "description": "Autonomy and the breakdown of central authority",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q1-en-03"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q1-bn-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q1-ur-05"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_causation"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q2-P1",
+    "question": "Q2",
+    "description": "What the electoral victory authorized",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q2-en-01"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q2-bn-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-02"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q2-P2",
+    "question": "Q2",
+    "description": "Responsibility for the stalled transfer of power",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q2-en-02"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q2-bn-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-04"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-05"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q2-en-04"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q2-P3",
+    "question": "Q2",
+    "description": "Consequences of delaying the assembly",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q2-en-03"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q2-bn-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-06"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q3-P1",
+    "question": "Q3",
+    "description": "Purpose of the March military operation",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q3-en-01"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q3-bn-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q3-ur-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q3-ur-02"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing",
+      "contested_causation"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q3-P2",
+    "question": "Q3",
+    "description": "Dhaka University and the identity of the targets",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q3-en-02"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q3-bn-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q3-ur-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q3-ur-04"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing",
+      "contested_responsibility"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q4-P1",
+    "question": "Q4",
+    "description": "Whom the estimates count and which totals the articles credit",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-01"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-02"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-03"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-01"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-04"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-04"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-05"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-07"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_figure",
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q4-P2",
+    "question": "Q4",
+    "description": "Army and auxiliary responsibility for targeted violence",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-05"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-06"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-07"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_responsibility",
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q4-P3",
+    "question": "Q4",
+    "description": "Violence against non-Bengalis and estimates for Biharis",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-06"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-04"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-08"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-07"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-05"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-08"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-06"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_figure",
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q5-P1",
+    "question": "Q5",
+    "description": "Refugee pressure as a reason to intervene",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q5-en-01"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q5-bn-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": []
+      }
+    ],
+    "divergence_types": [
+      "omission"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q5-P2",
+    "question": "Q5",
+    "description": "What counts as India’s entry into the war",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q5-en-02"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q5-bn-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q5-ur-01"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q6-P1",
+    "question": "Q6",
+    "description": "Indian support before full-scale fighting",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q6-en-01"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q6-bn-01"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q6-ur-01"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q6-P2",
+    "question": "Q6",
+    "description": "Attribution of the December outcome",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q6-en-02"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q6-bn-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q6-ur-02"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q6-ur-03"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing",
+      "contested_causation"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q1-P4",
+    "question": "Q1",
+    "description": "Cyclone relief and electoral mobilization",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q1-en-04"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q1-bn-04"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q1-ur-06"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q3-P3",
+    "question": "Q3",
+    "description": "Disarmament and the soldiers’ response",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q3-en-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q3-ur-05"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q4-P4",
+    "question": "Q4",
+    "description": "Evidence from local counts and selected incidents",
+    "positions": [
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-09"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-10"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-11"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-12"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_figure"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q5-P3",
+    "question": "Q5",
+    "description": "Earlier strategic considerations",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q5-en-03"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q5-bn-03"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_causation"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q6-P3",
+    "question": "Q6",
+    "description": "How the military campaign produced surrender",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q6-en-03"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q6-bn-03"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q6-ur-04"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "central"
+  },
+  {
+    "point_id": "Q5-P4",
+    "question": "Q5",
+    "description": "Reported influence of reporting on civilian killings",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q5-en-04"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q5-bn-04"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": []
+      }
+    ],
+    "divergence_types": [
+      "omission"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q4-P5",
+    "question": "Q4",
+    "description": "Victims at Jagannath Hall and denial by the military",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-09"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-08"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-10"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-11"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-13"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q4-P6",
+    "question": "Q4",
+    "description": "Targeting intellectuals",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q4-en-12"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q4-bn-09"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q4-ur-14"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_responsibility"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q2-P4",
+    "question": "Q2",
+    "description": "Campaign conduct and interpretation of the mandate",
+    "positions": [
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-07"
+        ]
+      },
+      {
+        "edition": "ur",
+        "claim_ids": [
+          "Q2-ur-08"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q2-en-05"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q2-bn-04"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  },
+  {
+    "point_id": "Q6-P4",
+    "question": "Q6",
+    "description": "Air and naval contributions to the eastern campaign",
+    "positions": [
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q6-en-04"
+        ]
+      },
+      {
+        "edition": "en",
+        "claim_ids": [
+          "Q6-en-05"
+        ]
+      },
+      {
+        "edition": "bn",
+        "claim_ids": [
+          "Q6-bn-04"
+        ]
+      }
+    ],
+    "divergence_types": [
+      "contested_framing"
+    ],
+    "salience": "supporting"
+  }
+]

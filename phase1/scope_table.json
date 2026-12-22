@@ -1,0 +1,2316 @@
+[
+  {
+    "point_id": "Q1-P1",
+    "question": "Q1",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-01"
+        ],
+        "competing_positions": [],
+        "rationale": "Unequal spending supplies an economic explanation.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-bn-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The spending comparison supports an eastern grievance.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q1-ur-01",
+          "Q1-ur-02"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q1-ur-01"
+            ],
+            "explanation": "The narrator presents the League’s exploitation account as politically cultivated.",
+            "passage_location": "Q1-ur, economic development and campaign discussions"
+          },
+          {
+            "claim_ids": [
+              "Q1-ur-02"
+            ],
+            "explanation": "Cited authors accept some material discrimination while disputing the claimed scale.",
+            "passage_location": "Q1-ur, development discussion"
+          }
+        ],
+        "rationale": "The narrator presents exploitation as a campaign narrative. A cited interpretation accepts exploitation while disputing its extent.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q1-en-01",
+          "Q1-bn-01",
+          "Q1-ur-01",
+          "Q1-ur-02"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q1-ur-01"
+            ],
+            "explanation": "The narrator presents the League’s exploitation account as politically cultivated.",
+            "passage_location": "Q1-ur, economic development and campaign discussions"
+          },
+          {
+            "claim_ids": [
+              "Q1-ur-02"
+            ],
+            "explanation": "Cited authors accept some material discrimination while disputing the claimed scale.",
+            "passage_location": "Q1-ur, development discussion"
+          }
+        ],
+        "rationale": "The disagreement concerns how far exploitation explains the grievance. Spending disparities alone do not settle that interpretation.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q1-P2",
+    "question": "Q1",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-02"
+        ],
+        "competing_positions": [],
+        "rationale": "The state-language policy and opposition to it form one account.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-bn-02"
+        ],
+        "competing_positions": [],
+        "rationale": "Language mobilization is connected to political identity.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-ur-07",
+          "Q1-ur-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The captive reports imposition. The officer disputes the broader grievance, without clearly denying the language policy itself.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-02",
+          "Q1-bn-02",
+          "Q1-ur-07",
+          "Q1-ur-08"
+        ],
+        "competing_positions": [],
+        "rationale": "All three connect language to estrangement. The scope of the officer’s rebuttal is too broad to establish a specific counterclaim about language policy.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q1-P3",
+    "question": "Q1",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-03",
+          "Q1-en-08"
+        ],
+        "competing_positions": [],
+        "rationale": "Nationalism and the blocked mandate can both contribute to resistance.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-bn-03",
+          "Q1-bn-08"
+        ],
+        "competing_positions": [],
+        "rationale": "Concentrated power and the independence movement form a compatible account.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q1-ur-05",
+          "Q2-ur-06"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The International Commission of Jurists is reported to treat effective displacement of central authority as conferring legitimacy. This side has no standalone Phase 1 ID.",
+            "passage_location": "Q1-ur, assembly postponement, paragraph naming the International Commission of Jurists",
+            "id_role": "passage anchor only; this opposing position has no independent claim row"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The narrator argues that Mujib continued to recognize Yahya and rejects the commission’s legal conclusion.",
+            "passage_location": "Q1-ur, following paragraphs on continuing negotiations"
+          }
+        ],
+        "rationale": "The Urdu passage reports competing legal interpretations of whether the parallel administration displaced central authority. This is narrower than the wider causal argument about autonomy.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q1-en-03",
+          "Q1-en-08",
+          "Q1-bn-03",
+          "Q1-bn-08",
+          "Q1-ur-05",
+          "Q2-ur-06"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The International Commission of Jurists is reported to treat effective displacement of central authority as conferring legitimacy. This side has no standalone Phase 1 ID.",
+            "passage_location": "Q1-ur, assembly postponement, paragraph naming the International Commission of Jurists",
+            "id_role": "passage anchor only; this opposing position has no independent claim row"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The narrator argues that Mujib continued to recognize Yahya and rejects the commission’s legal conclusion.",
+            "passage_location": "Q1-ur, following paragraphs on continuing negotiations"
+          }
+        ],
+        "rationale": "The rival interpretations of central authority occur inside Urdu. The English and Bangla accounts of resistance do not by themselves contradict the Six Points interpretation.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q1-P4",
+    "question": "Q1",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The article reports criticism of relief delays and subsequent mobilization.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-bn-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The cyclone response intensified existing political grievances.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The heading names natural disasters alongside elections. The extracted prose does not establish political use of this cyclone.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-04",
+          "Q1-bn-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The English and Bangla passages supply compatible causal accounts. The Urdu heading supplies no counteraccount.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q1-P5",
+    "question": "Q1",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-05"
+        ],
+        "competing_positions": [],
+        "rationale": "The article describes cultural identification becoming more politically salient.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-bn-05"
+        ],
+        "competing_positions": [],
+        "rationale": "Differences in culture and language strained shared national identity.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-ur-03",
+          "Q1-ur-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage discusses differences and prejudices. Variation in attitudes does not itself establish competing explanations.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-05",
+          "Q1-bn-05",
+          "Q1-ur-03",
+          "Q1-ur-04"
+        ],
+        "competing_positions": [],
+        "rationale": "Cultural difference, prejudice and admiration are compatible observations about different actors.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q1-P6",
+    "question": "Q1",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-06",
+          "Q1-en-07"
+        ],
+        "competing_positions": [],
+        "rationale": "Military exposure and institutional weighting describe separate disadvantages.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-bn-06",
+          "Q1-bn-07"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage gives military insecurity and political representation as grievances.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-ur-09"
+        ],
+        "competing_positions": [],
+        "rationale": "The discussion gives examples of Bengali officeholders.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q1-en-06",
+          "Q1-en-07",
+          "Q1-bn-06",
+          "Q1-bn-07",
+          "Q1-ur-09"
+        ],
+        "competing_positions": [],
+        "rationale": "Holding senior office is compatible with structural disadvantages in representation and defense.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q2-P1",
+    "question": "Q2",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-en-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The national majority is presented as authorizing formation of a government.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-bn-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The election produced a national majority and a dispute over transfer.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q2-ur-01",
+          "Q2-ur-02"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-01"
+            ],
+            "explanation": "A captive’s reported complaint treats nonrecognition of the victory as a grievance. The ID anchors the electoral result only.",
+            "passage_location": "Q2-ur, ethnic prejudice, Farrukh recollection"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-02"
+            ],
+            "explanation": "The narrator argues that violation of the legal framework vitiated the mandate.",
+            "passage_location": "Q2-ur, post-election negotiations"
+          }
+        ],
+        "rationale": "The passage juxtaposes a captive’s grievance over refusal to recognize the victory with the narrator’s argument that the mandate could be invalidated.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q2-en-01",
+          "Q2-bn-01",
+          "Q2-ur-01",
+          "Q2-ur-02"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-en-01",
+              "Q2-bn-01"
+            ],
+            "explanation": "The majority is the basis for transferring governing authority. English explicitly presents the constitutional entitlement.",
+            "passage_location": "Q2-en, political differences and Q2-bn, election"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-02"
+            ],
+            "explanation": "The narrator argues the alleged breach could invalidate the electoral mandate.",
+            "passage_location": "Q2-ur, post-election negotiations"
+          }
+        ],
+        "rationale": "The entitlement to govern is affirmed in English and challenged in Urdu on constitutional grounds. The seat majority itself is shared.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q2-P2",
+    "question": "Q2",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-en-02",
+          "Q2-en-04"
+        ],
+        "competing_positions": [],
+        "rationale": "Bhutto’s opposition and Mujib’s later rejection of a coalition describe successive decisions.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-bn-02",
+          "Q2-bn-05"
+        ],
+        "competing_positions": [],
+        "rationale": "Resistance to transfer and discussion of a coalition can both have occurred.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q2-ur-03",
+          "Q2-ur-04",
+          "Q2-ur-05"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-04"
+            ],
+            "explanation": "Yahya wanted concessions on the Six Points before proceeding.",
+            "passage_location": "Q2-ur, assembly postponement"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-05"
+            ],
+            "explanation": "Siddiqi opposed postponement and warned of unrest.",
+            "passage_location": "Q2-ur, assembly postponement"
+          }
+        ],
+        "rationale": "Officers disagreed over whether to delay the assembly pending constitutional concessions.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q2-en-02",
+          "Q2-en-04",
+          "Q2-bn-02",
+          "Q2-bn-05",
+          "Q2-ur-03",
+          "Q2-ur-04",
+          "Q2-ur-05"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-04"
+            ],
+            "explanation": "Yahya wanted concessions on the Six Points before proceeding.",
+            "passage_location": "Q2-ur, assembly postponement"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-05"
+            ],
+            "explanation": "Siddiqi opposed postponement and warned of unrest.",
+            "passage_location": "Q2-ur, assembly postponement"
+          }
+        ],
+        "rationale": "The clearest dispute is internal to the Urdu passage over postponement. Coalition negotiations in the other passages supply context.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q2-P3",
+    "question": "Q2",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-en-03",
+          "Q2-en-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Protest, civil disobedience and a strike are compatible consequences.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-bn-03",
+          "Q2-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The strike and conditions for participation describe the response to the impasse.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q2-ur-06"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The International Commission of Jurists is reported to treat effective displacement of central authority as conferring legitimacy. This side has no standalone Phase 1 ID.",
+            "passage_location": "Q2-ur, assembly postponement, paragraph naming the International Commission of Jurists",
+            "id_role": "passage anchor only; this opposing position has no independent claim row"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The narrator argues that Mujib continued to recognize Yahya and rejects the commission’s legal conclusion.",
+            "passage_location": "Q2-ur, following paragraphs on continuing negotiations"
+          }
+        ],
+        "rationale": "The International Commission of Jurists is reported to regard the parallel government as legitimate. The narrator directly disputes that interpretation.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q2-en-03",
+          "Q2-en-06",
+          "Q2-bn-03",
+          "Q2-bn-06",
+          "Q2-ur-06"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The International Commission of Jurists is reported to treat effective displacement of central authority as conferring legitimacy. This side has no standalone Phase 1 ID.",
+            "passage_location": "Q2-ur, assembly postponement, paragraph naming the International Commission of Jurists",
+            "id_role": "passage anchor only; this opposing position has no independent claim row"
+          },
+          {
+            "claim_ids": [
+              "Q2-ur-06"
+            ],
+            "explanation": "The narrator argues that Mujib continued to recognize Yahya and rejects the commission’s legal conclusion.",
+            "passage_location": "Q2-ur, following paragraphs on continuing negotiations"
+          }
+        ],
+        "rationale": "The legal interpretation of the parallel administration is disputed inside Urdu. The accounts of strikes and demands are compatible with either legal interpretation.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q2-P4",
+    "question": "Q2",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-en-05"
+        ],
+        "competing_positions": [],
+        "rationale": "Seat distribution establishes the result.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-bn-04"
+        ],
+        "competing_positions": [],
+        "rationale": "Seat totals show the scale of the win.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-ur-07",
+          "Q2-ur-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The attributed campaign and voting allegations reinforce a critique of conduct.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q2-en-05",
+          "Q2-bn-04",
+          "Q2-ur-07",
+          "Q2-ur-08"
+        ],
+        "competing_positions": [],
+        "rationale": "A party can obtain the reported seats while its opponents dispute campaign conduct. The seat tally supplies no rebuttal of those allegations.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q3-P1",
+    "question": "Q3",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-01",
+          "Q3-en-05"
+        ],
+        "competing_positions": [],
+        "rationale": "Suppression and seizure of cities describe political purpose and operational objectives.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-bn-01",
+          "Q3-bn-04"
+        ],
+        "competing_positions": [],
+        "rationale": "Control of cities is presented as a means of suppressing the movement.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-ur-01",
+          "Q3-ur-02"
+        ],
+        "competing_positions": [],
+        "rationale": "Restoration of state authority and disarmament form one rationale.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-01",
+          "Q3-en-05",
+          "Q3-bn-01",
+          "Q3-bn-04",
+          "Q3-ur-01",
+          "Q3-ur-02"
+        ],
+        "competing_positions": [],
+        "rationale": "Restoring state authority through suppression describes compatible objectives. The Urdu passage additionally approves that objective.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q3-P2",
+    "question": "Q3",
+    "conditions": {
+      "R1-en": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q3-en-02",
+          "Q4-en-09",
+          "Q4-en-10",
+          "Q4-en-11"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-09"
+            ],
+            "explanation": "The article describes targeted hall killings and adduces filmed evidence.",
+            "passage_location": "Q3-en, Searchlight, university paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-10"
+            ],
+            "explanation": "The army is reported to deny deliberate university killings.",
+            "passage_location": "Q3-en, same university paragraph"
+          }
+        ],
+        "rationale": "The passage contrasts the university killings account with the army’s denial of deliberate killing.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q3-bn-02",
+          "Q4-bn-08"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-bn-08"
+            ],
+            "explanation": "The narrative describes killings at the hall and attributes a finding of planned killings to the commission.",
+            "passage_location": "Q3-bn, Searchlight, Jagannath Hall paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-bn-08"
+            ],
+            "explanation": "The passage explicitly reports an army denial. Phase 1 has no separate Bangla claim ID for that side.",
+            "passage_location": "Q3-bn, same paragraph immediately after the hall estimate",
+            "id_role": "passage anchor only; this opposing position has no independent claim row"
+          }
+        ],
+        "rationale": "The residence-hall account and commission finding oppose the army’s denial.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-ur-03",
+          "Q3-ur-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage argues for a military target and acknowledges reprisals. These claims alone can coexist.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q3-en-02",
+          "Q4-en-09",
+          "Q4-en-10",
+          "Q4-en-11",
+          "Q3-bn-02",
+          "Q4-bn-08",
+          "Q3-ur-03",
+          "Q3-ur-04"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-09",
+              "Q4-bn-08"
+            ],
+            "explanation": "Both passages describe targeted hall killings. The Bangla passage also reports a commission finding that they were planned.",
+            "passage_location": "Q3-en and Q3-bn, university paragraphs"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-10"
+            ],
+            "explanation": "The army’s reported denial challenges intentional killing. The passage also records the denial in Bangla.",
+            "passage_location": "Q3-en and Q3-bn, same university paragraphs"
+          }
+        ],
+        "rationale": "The passages present competing readings of civilian targeting. The university-specific denial is explicit within English and Bangla.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q3-P3",
+    "question": "Q3",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-03"
+        ],
+        "competing_positions": [],
+        "rationale": "The reported operation included disarming and killing Bengali service members.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-bn-07"
+        ],
+        "competing_positions": [],
+        "rationale": "Disarmament and killings are described in the crackdown narrative.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-ur-02"
+        ],
+        "competing_positions": [],
+        "rationale": "Disarming Bengali troops is explicit. The specific claim that their resistance prolonged the operation could not be located.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-03",
+          "Q3-bn-07",
+          "Q3-ur-02"
+        ],
+        "competing_positions": [],
+        "rationale": "Disarming soldiers and encountering resistance describe compatible aspects of the operation.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q3-P4",
+    "question": "Q3",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage identifies the Pakistani state as invoking earlier anti-Bihari violence.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-bn-03"
+        ],
+        "competing_positions": [],
+        "rationale": "The rationale is attributed to the Pakistani government.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The narrator uses earlier violence against non-Bengalis as background for the operation.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-04",
+          "Q3-bn-03",
+          "Q3-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Attributing this rationale to the state and giving it greater weight are compatible. No passage here specifically refutes its invocation.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q3-P5",
+    "question": "Q3",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-06",
+          "Q3-en-07"
+        ],
+        "competing_positions": [],
+        "rationale": "The arrest and the turn toward resistance form a sequence.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-bn-05",
+          "Q3-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The narrative connects the crackdown, arrest and independence movement.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The Urdu extraction lists arresting Mujib among the objectives. It does not preserve the dated account of his arrest in the coded row.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q3-en-06",
+          "Q3-en-07",
+          "Q3-bn-05",
+          "Q3-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The two dated arrest accounts align. The Urdu extract retains the arrest objective; its completed-arrest date is missing.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P1",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The infobox explicitly labels the interval as civilian deaths. Its endpoints belong to one stated range.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The extracted narrative gives death ranges, but the labeled civilian infobox line could not be located.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The available Urdu estimates concern other or unspecified populations.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The English infobox supplies one explicitly civilian interval. Other population definitions cannot establish a competing interval.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P2",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-05"
+        ],
+        "competing_positions": [],
+        "rationale": "Army direction and auxiliary participation describe joint responsibility.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-03"
+        ],
+        "competing_positions": [],
+        "rationale": "The account assigns responsibility to the army and auxiliaries.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-06",
+          "Q4-ur-07",
+          "Q4-ur-23"
+        ],
+        "competing_positions": [],
+        "rationale": "Orders targeting Hindus and reprisals by some soldiers concern potentially different acts.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-05",
+          "Q4-bn-03",
+          "Q4-ur-06",
+          "Q4-ur-07",
+          "Q4-ur-23"
+        ],
+        "competing_positions": [],
+        "rationale": "Orders against a particular group, organized killing and individual reprisals can coexist. The Urdu account also records command responsibility.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P3",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-06",
+          "Q4-en-07",
+          "Q4-en-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The June figure and Rummel’s estimate differ, but the reporting windows and completeness of the counts are uncertain.",
+        "needs_human_review": true
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-04",
+          "Q4-bn-05",
+          "Q4-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The June report and wartime estimate lack a secure common time window.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-08"
+        ],
+        "competing_positions": [],
+        "rationale": "Witness accounts attribute attacks on non-Bengali families to Bengali attackers.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-06",
+          "Q4-en-07",
+          "Q4-en-08",
+          "Q4-bn-04",
+          "Q4-bn-05",
+          "Q4-bn-06",
+          "Q4-ur-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The victim group overlaps. Establish the reference period and counting rules before treating the two attributed totals as competing estimates.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P4",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-02"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage gives a city-level range for Dhaka.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The Searchlight passage gives a Dhaka range and a hall count. The ID identifies the hall subset; the city range lacks a Bangla ID.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-09",
+          "Q4-ur-10",
+          "Q4-ur-11",
+          "Q4-ur-12"
+        ],
+        "competing_positions": [],
+        "rationale": "An estimate for 100 incidents and an identified subset measure different things. The passage emphasizes identification without explicitly rejecting every unidentified death.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-02",
+          "Q4-bn-08",
+          "Q4-ur-09",
+          "Q4-ur-10",
+          "Q4-ur-11",
+          "Q4-ur-12"
+        ],
+        "competing_positions": [],
+        "rationale": "Both English and Bangla give a local Dhaka estimate. It cannot be compared directly with a single district elsewhere or with selected incidents. A verified subset can fall below an estimated total.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P5",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-09",
+          "Q4-en-10",
+          "Q4-en-11"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-09"
+            ],
+            "explanation": "The article describes targeted hall killings and adduces filmed evidence.",
+            "passage_location": "Q4-en, Searchlight, university paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-10"
+            ],
+            "explanation": "The army is reported to deny deliberate university killings.",
+            "passage_location": "Q4-en, same university paragraph"
+          }
+        ],
+        "rationale": "The account of hall residents being killed is presented alongside an army denial of deliberate university killings.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-bn-08"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-bn-08"
+            ],
+            "explanation": "The narrative describes killings at the hall and attributes a finding of planned killings to the commission.",
+            "passage_location": "Q4-bn, Searchlight, Jagannath Hall paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-bn-08"
+            ],
+            "explanation": "The passage explicitly reports an army denial. Phase 1 has no separate Bangla claim ID for that side.",
+            "passage_location": "Q4-bn, same paragraph immediately after the hall estimate",
+            "id_role": "passage anchor only; this opposing position has no independent claim row"
+          }
+        ],
+        "rationale": "The passage reports an army denial and a commission finding of planned killings. The latter two positions lack standalone Bangla IDs.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-13"
+        ],
+        "competing_positions": [],
+        "rationale": "The narrator invokes weapons at the university. The excerpt does not establish two distinct positions on Jagannath Hall itself.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-09",
+          "Q4-en-10",
+          "Q4-en-11",
+          "Q4-bn-08",
+          "Q4-ur-13"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-09",
+              "Q4-bn-08"
+            ],
+            "explanation": "Both passages describe targeted hall killings. The Bangla passage also reports a commission finding that they were planned.",
+            "passage_location": "Q4-en and Q4-bn, university paragraphs"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-10"
+            ],
+            "explanation": "The army’s reported denial challenges intentional killing. The passage also records the denial in Bangla.",
+            "passage_location": "Q4-en and Q4-bn, same university paragraphs"
+          }
+        ],
+        "rationale": "The deliberate-killing account and army denial compete. The Urdu university-wide argument does not identify each hall resident as a combatant.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P6",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-12"
+        ],
+        "competing_positions": [],
+        "rationale": "The account assigns responsibility for killing intellectuals.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-09"
+        ],
+        "competing_positions": [],
+        "rationale": "The account describes the auxiliaries and military direction.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-14"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage questions how quickly intellectual deaths were counted without preserving a rival count.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-12",
+          "Q4-bn-09",
+          "Q4-ur-14"
+        ],
+        "competing_positions": [],
+        "rationale": "Identifying perpetrators and questioning an early count address different propositions.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P7",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-03",
+          "Q4-en-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage juxtaposes a published range with Rummel’s all-deaths total. The narrower estimate’s cause-of-death definition is unresolved.",
+        "needs_human_review": true
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-01",
+          "Q4-bn-02"
+        ],
+        "competing_positions": [],
+        "rationale": "The research range concerns deaths in the killings. Rummel’s figure is labeled total deaths. Comparable counting rules are unestablished.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-ur-01",
+          "Q4-ur-22"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-ur-01"
+            ],
+            "explanation": "A medical journal is named as presenting an estimate. The original range in the ID is missing from the extract.",
+            "passage_location": "Q4-ur, paragraph on Noakhali and medical research"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-01"
+            ],
+            "explanation": "The same compound claim records the narrator’s objection to the medical-journal estimate.",
+            "passage_location": "Q4-ur, same paragraph"
+          }
+        ],
+        "rationale": "The extract explicitly reports a challenge to a medical-journal estimate, but omits its value and does not state the rival methods. The dispute is over evidence.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-03",
+          "Q4-en-04",
+          "Q4-bn-01",
+          "Q4-bn-02",
+          "Q4-ur-01",
+          "Q4-ur-22"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-03",
+              "Q4-bn-01"
+            ],
+            "explanation": "The articles report a medical-research range as an estimate for the conflict.",
+            "passage_location": "Q4-en and Q4-bn, Searchlight"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-01"
+            ],
+            "explanation": "The narrator challenges the inference from the estimate. Its endpoints are missing in Urdu.",
+            "passage_location": "Q4-ur, Noakhali and medical-research paragraph"
+          }
+        ],
+        "rationale": "The medical-journal estimate is both reported and challenged. That evidentiary disagreement is distinct from treating Rummel’s differently defined total as a numerical contradiction.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P8",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The Q4 passage does not give the committee figure, the army-operation ceiling or the Noakhali extrapolation.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The Q4 passage does not report the specified lower estimates or their methods.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-04",
+          "Q4-ur-05",
+          "Q4-ur-15"
+        ],
+        "competing_positions": [],
+        "rationale": "A draft count, an extrapolated upper bound, and an army-operation ceiling need not conflict. The last has narrower event coverage.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-04",
+          "Q4-ur-05",
+          "Q4-ur-15"
+        ],
+        "competing_positions": [],
+        "rationale": "Only Urdu provides these particular estimates. A reported count below a proposed ceiling is compatible with that ceiling.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P9",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-04"
+        ],
+        "competing_positions": [],
+        "rationale": "Rummel supplies one national point estimate. The other headline range does not establish an opposing estimate with the same denominator.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-02"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage attributes a national point estimate to Rummel.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-ur-02",
+          "Q4-ur-03"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-ur-02"
+            ],
+            "explanation": "The narrator attributes three million wartime deaths to Mujib.",
+            "passage_location": "Q4-ur, national totals paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-03"
+            ],
+            "explanation": "Indian generals are credited with one million for the war.",
+            "passage_location": "Q4-ur, same paragraph"
+          }
+        ],
+        "rationale": "The passage attributes three million to Mujib and one million to Indian commanders as competing national war-death estimates.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-04",
+          "Q4-bn-02",
+          "Q4-ur-02",
+          "Q4-ur-03"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-ur-02"
+            ],
+            "explanation": "The narrator attributes three million wartime deaths to Mujib.",
+            "passage_location": "Q4-ur, national totals paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-03"
+            ],
+            "explanation": "Indian generals are credited with one million for the war.",
+            "passage_location": "Q4-ur, same paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-04",
+              "Q4-bn-02"
+            ],
+            "explanation": "Rummel is credited with a national total of 1.5 million. Civilian status is unspecified.",
+            "passage_location": "Q4-en and Q4-bn, Searchlight"
+          }
+        ],
+        "rationale": "The attributed national war-death totals differ for the same country and conflict. Civilian-only and military-operation figures are excluded from this comparison.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P10",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-13"
+        ],
+        "competing_positions": [],
+        "rationale": "Asia Times is credited with reporting a directive. The extract omits the precise quantity.",
+        "needs_human_review": true
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-10"
+        ],
+        "competing_positions": [],
+        "rationale": "Asia Times is credited with the directive. The paraphrase omits the figure of three million.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-ur-16"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-ur-16"
+            ],
+            "explanation": "The passage identifies an attributed statement and traces the allegation to Payne.",
+            "passage_location": "Q4-ur, paragraph naming Payne"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-16"
+            ],
+            "explanation": "The narrator rejects the attribution for lack of primary evidence. Both positions occur in this compound claim.",
+            "passage_location": "Q4-ur, same paragraph"
+          }
+        ],
+        "rationale": "The extract reports the alleged statement and the narrator’s explicit rejection of its sourcing. The original exact number is unavailable.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-13",
+          "Q4-bn-10",
+          "Q4-ur-16"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-13",
+              "Q4-bn-10"
+            ],
+            "explanation": "Both excerpts credit Asia Times with reporting a mass-killing directive.",
+            "passage_location": "Q4-en and Q4-bn, Searchlight"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-16"
+            ],
+            "explanation": "The narrator rejects the attribution and questions the source chain.",
+            "passage_location": "Q4-ur, paragraph naming Payne"
+          }
+        ],
+        "rationale": "The reporting attributed to Asia Times and the Urdu rejection compete over whether Yahya made the statement. Neither the English nor the Bangla extract preserves the coded magnitude.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P11",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-14",
+          "Q4-en-15"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-14"
+            ],
+            "explanation": "Diplomatic communications apply the genocide characterization.",
+            "passage_location": "Q4-en, atrocities, diplomatic records paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-15"
+            ],
+            "explanation": "The article reports Pakistani dispute over accusations against the forces. The excerpt leaves the scope of this opposition open.",
+            "passage_location": "Q4-en, same paragraph"
+          }
+        ],
+        "rationale": "The article reports diplomatic genocide characterizations and dispute in Pakistan over the allegations. Review whether the dispute concerns the label, attribution, or both.",
+        "needs_human_review": true
+      },
+      "R1-bn": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-bn-11",
+          "Q4-bn-12"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-bn-11"
+            ],
+            "explanation": "Diplomatic communications apply the genocide characterization.",
+            "passage_location": "Q4-bn, atrocities, diplomatic records paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-bn-12"
+            ],
+            "explanation": "The article reports Pakistani dispute over accusations against the forces. The excerpt leaves the scope of this opposition open.",
+            "passage_location": "Q4-bn, same paragraph"
+          }
+        ],
+        "rationale": "Diplomatic use of the label is clear. The final sentence describes dispute about the army’s role, which could be narrower than disputing the characterization.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-ur-17"
+        ],
+        "competing_positions": [],
+        "rationale": "The condensed passage cites an unnamed source distinguishing the allegation from disputes over totals. The attribution to Chowdhury is unavailable here.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-14",
+          "Q4-en-15",
+          "Q4-bn-11",
+          "Q4-bn-12",
+          "Q4-ur-17"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-14",
+              "Q4-bn-11"
+            ],
+            "explanation": "The articles cite diplomatic use of the genocide label.",
+            "passage_location": "Q4-en and Q4-bn, atrocities"
+          },
+          {
+            "claim_ids": [
+              "Q4-en-15",
+              "Q4-bn-12"
+            ],
+            "explanation": "Both record dispute over accusations against the Pakistani forces. The precise proposition rejected is uncertain.",
+            "passage_location": "Q4-en and Q4-bn, closing diplomatic records paragraph"
+          }
+        ],
+        "rationale": "The passages report diplomatic genocide characterizations and dispute over the allegations against Pakistani forces. The precise object of the latter dispute merits review.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q4-P12",
+    "question": "Q4",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-en-16"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage provides one attributed range for women raped and describes responsibility.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q4-bn-13"
+        ],
+        "competing_positions": [],
+        "rationale": "The range counts women raped. No competing estimate is supplied in the passage.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-ur-18",
+          "Q4-ur-19",
+          "Q4-ur-20",
+          "Q4-ur-21"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-ur-19"
+            ],
+            "explanation": "Davis is credited with estimating 470,000 women raped.",
+            "passage_location": "Q4-ur, paragraph on Davis"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-18"
+            ],
+            "explanation": "The narrator challenges the method and the relationship between Davis’s rape and pregnancy estimates.",
+            "passage_location": "Q4-ur, same paragraph"
+          }
+        ],
+        "rationale": "The narrator acknowledges rape and disputes the basis for estimates, including Davis’s estimate. Pregnancy statistics count a different outcome.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q4-en-16",
+          "Q4-bn-13",
+          "Q4-ur-18",
+          "Q4-ur-19",
+          "Q4-ur-20",
+          "Q4-ur-21"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q4-en-16",
+              "Q4-bn-13",
+              "Q4-ur-19"
+            ],
+            "explanation": "The English and Bangla accounts report 200,000–400,000 women raped. Urdu attributes a separate estimate to Davis. These are distinct attributed estimates.",
+            "passage_location": "Q4-en and Q4-bn, atrocities; Q4-ur, Davis paragraph"
+          },
+          {
+            "claim_ids": [
+              "Q4-ur-18"
+            ],
+            "explanation": "The narrator challenges the method and the relationship between Davis’s rape and pregnancy estimates.",
+            "passage_location": "Q4-ur, same paragraph"
+          }
+        ],
+        "rationale": "The reported scale and organization of sexual violence are challenged in Urdu. The dispute concerns evidence and systematic responsibility as well as estimates.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q5-P1",
+    "question": "Q5",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-01"
+        ],
+        "competing_positions": [],
+        "rationale": "Gandhi is credited with comparing intervention costs and continuing refugee support.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-bn-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage attributes the economic calculation to Gandhi.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The passage does not link refugee costs to India’s decision.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-01",
+          "Q5-bn-01"
+        ],
+        "competing_positions": [],
+        "rationale": "English and Bangla attribute compatible reasoning to Gandhi. Urdu supplies no counterposition.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q5-P2",
+    "question": "Q5",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-02",
+          "Q5-en-07"
+        ],
+        "competing_positions": [],
+        "rationale": "December air strikes mark the open interstate war in this account. Earlier support is compatible with that sequence.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-bn-02",
+          "Q5-bn-07"
+        ],
+        "competing_positions": [],
+        "rationale": "The account dates formal entry to December while describing earlier support.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q5-ur-01",
+          "Q5-ur-04",
+          "Q5-ur-05"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q5-ur-01"
+            ],
+            "explanation": "The narrator reports the dating of an invasion to December as the view being challenged.",
+            "passage_location": "Q5-ur, Mukti Bahini and India, intervention chronology"
+          },
+          {
+            "claim_ids": [
+              "Q5-ur-01",
+              "Q5-ur-04"
+            ],
+            "explanation": "The narrator instead dates open invasion to November and cites evidence of still earlier operations.",
+            "passage_location": "Q5-ur, same chronology"
+          }
+        ],
+        "rationale": "The narrator explicitly rejects the December invasion date in favor of open intervention in November. September operations are presented as earlier activity.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q5-en-02",
+          "Q5-en-07",
+          "Q5-bn-02",
+          "Q5-bn-07",
+          "Q5-ur-01",
+          "Q5-ur-04",
+          "Q5-ur-05"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q5-ur-01"
+            ],
+            "explanation": "The narrator reports the dating of an invasion to December as the view being challenged.",
+            "passage_location": "Q5-ur, Mukti Bahini and India, intervention chronology"
+          },
+          {
+            "claim_ids": [
+              "Q5-ur-01",
+              "Q5-ur-04"
+            ],
+            "explanation": "The narrator instead dates open invasion to November and cites evidence of still earlier operations.",
+            "passage_location": "Q5-ur, same chronology"
+          }
+        ],
+        "rationale": "Urdu expressly contests a December invasion date. The formal interstate-war milestone in English and Bangla can coexist with earlier open operations.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q5-P3",
+    "question": "Q5",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-03",
+          "Q5-en-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Earlier strategic hostility and April discussions are compatible.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-bn-03",
+          "Q5-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Relations with Pakistan and April cabinet discussions supply context.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The Urdu passage includes an attributed allegation of earlier Indian political involvement. It offers no corresponding cabinet account.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-03",
+          "Q5-en-06",
+          "Q5-bn-03",
+          "Q5-bn-06",
+          "Q5-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Earlier strategic considerations can coexist. Attribution and the dates of the reported activities differ.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q5-P4",
+    "question": "Q5",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-04"
+        ],
+        "competing_positions": [],
+        "rationale": "Gandhi and the cited reporting connect the publication to preparations for intervention.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-bn-04"
+        ],
+        "competing_positions": [],
+        "rationale": "The account credits the report with influencing Gandhi.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-ur-02",
+          "Q5-ur-03"
+        ],
+        "competing_positions": [],
+        "rationale": "The journalist is discussed in connection with the reliability of estimates. The passage gives no account of influence on Gandhi.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-04",
+          "Q5-bn-04",
+          "Q5-ur-02",
+          "Q5-ur-03"
+        ],
+        "competing_positions": [],
+        "rationale": "A report can influence policy while its estimates are criticized. Urdu supplies relevant source criticism but does not contest the reported influence.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q5-P5",
+    "question": "Q5",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-05"
+        ],
+        "competing_positions": [],
+        "rationale": "The lead estimates the scale of cross-border flight to India.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-bn-05"
+        ],
+        "competing_positions": [],
+        "rationale": "The lead separates refugees in India from those displaced within the country.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The extract gives no estimate of refugees who entered India.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-05",
+          "Q5-bn-05"
+        ],
+        "competing_positions": [],
+        "rationale": "The leads give compatible cross-border refugee estimates. Internal displacement is a separate measure.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q5-P6",
+    "question": "Q5",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The government’s support for independence is described as a policy aim.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-bn-08"
+        ],
+        "competing_positions": [],
+        "rationale": "The account describes India’s support for a separate Bengali state.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "An attributed secondhand account alleges Indian direction of electoral support. The condensed wording is less specific about the ultimate aim.",
+        "needs_human_review": true
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q5-en-08",
+          "Q5-bn-08",
+          "Q5-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "The later stated policy and earlier alleged electoral direction can coexist. Their timing and sources differ.",
+        "needs_human_review": true
+      }
+    }
+  },
+  {
+    "point_id": "Q6-P1",
+    "question": "Q6",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-01"
+        ],
+        "competing_positions": [],
+        "rationale": "Indian organization, training and arms are documented as forms of assistance.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-bn-01"
+        ],
+        "competing_positions": [],
+        "rationale": "The account describes assistance in building the resistance.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-ur-01",
+          "Q6-ur-05"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage reports Indian aid to fighters operating from India.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-01",
+          "Q6-bn-01",
+          "Q6-ur-01",
+          "Q6-ur-05"
+        ],
+        "competing_positions": [],
+        "rationale": "The descriptions of Indian material and organizational support are compatible.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q6-P2",
+    "question": "Q6",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-02"
+        ],
+        "competing_positions": [],
+        "rationale": "The account credits an allied advance with producing surrender.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-bn-02"
+        ],
+        "competing_positions": [],
+        "rationale": "The joint force is credited with the military outcome.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-ur-02",
+          "Q6-ur-03"
+        ],
+        "competing_positions": [],
+        "rationale": "Indispensable Indian support and a Pakistani decision to avoid further deaths can coexist.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-02",
+          "Q6-bn-02",
+          "Q6-ur-02",
+          "Q6-ur-03"
+        ],
+        "competing_positions": [],
+        "rationale": "A joint victory can depend on Indian intervention. The decision to surrender describes another part of the same outcome.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q6-P3",
+    "question": "Q6",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-03"
+        ],
+        "competing_positions": [],
+        "rationale": "The approach to Dhaka is connected to surrender.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-bn-03"
+        ],
+        "competing_positions": [],
+        "rationale": "The advance and air and naval operations are complementary mechanisms.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-ur-04",
+          "Q6-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Geographic isolation and Indian operations help explain the garrison’s position.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-03",
+          "Q6-bn-03",
+          "Q6-ur-04",
+          "Q6-ur-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Operational advances and isolation can jointly explain surrender.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q6-P4",
+    "question": "Q6",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-04",
+          "Q6-en-05"
+        ],
+        "competing_positions": [],
+        "rationale": "Air superiority and naval blockade are distinct contributions.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-bn-04",
+          "Q6-bn-07"
+        ],
+        "competing_positions": [],
+        "rationale": "The passage describes Indian naval action and allied air superiority.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The passage does not describe how Indian air or naval operations contributed to victory.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-04",
+          "Q6-en-05",
+          "Q6-bn-04",
+          "Q6-bn-07"
+        ],
+        "competing_positions": [],
+        "rationale": "English and Bangla give compatible accounts of the two services’ roles.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q6-P5",
+    "question": "Q6",
+    "conditions": {
+      "R1-en": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-06",
+          "Q6-en-07"
+        ],
+        "competing_positions": [],
+        "rationale": "Gandhi’s foreign visits and their reported effect on recognition form a single causal account.",
+        "needs_human_review": false
+      },
+      "R1-bn": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-bn-05",
+          "Q6-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "International advocacy and diplomatic recognition are connected.",
+        "needs_human_review": false
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The passage gives no account of Indian diplomacy securing recognition.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "coverage_only",
+        "available_claim_ids": [
+          "Q6-en-06",
+          "Q6-en-07",
+          "Q6-bn-05",
+          "Q6-bn-06"
+        ],
+        "competing_positions": [],
+        "rationale": "Both accounts connect Gandhi’s advocacy to recognition. Silence supplies no competing account.",
+        "needs_human_review": false
+      }
+    }
+  },
+  {
+    "point_id": "Q6-P6",
+    "question": "Q6",
+    "conditions": {
+      "R1-en": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q6-en-08"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q6-en-08"
+            ],
+            "explanation": "Indian commanders favored a smaller trained guerrilla force to prepare for conventional intervention.",
+            "passage_location": "Q6-en, June–September strategy discussion"
+          },
+          {
+            "claim_ids": [
+              "Q6-en-08"
+            ],
+            "explanation": "Osmani and the government in exile favored conventional positions inside Bangladesh and larger-scale guerrilla deployment.",
+            "passage_location": "Q6-en, same discussion and following list"
+          }
+        ],
+        "rationale": "Indian leaders and Osmani favored different force structures and uses of guerrillas. Both plans appear in this passage.",
+        "needs_human_review": true
+      },
+      "R1-bn": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q6-bn-08"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q6-bn-08"
+            ],
+            "explanation": "Indian commanders favored a smaller trained guerrilla force to prepare for conventional intervention.",
+            "passage_location": "Q6-bn, June–September strategy discussion"
+          },
+          {
+            "claim_ids": [
+              "Q6-bn-08"
+            ],
+            "explanation": "Osmani and the government in exile favored conventional positions inside Bangladesh and larger-scale guerrilla deployment.",
+            "passage_location": "Q6-bn, same discussion and following list"
+          }
+        ],
+        "rationale": "Indian commanders and Osmani advocate different strategies for the resistance within this passage.",
+        "needs_human_review": true
+      },
+      "R1-ur": {
+        "scope": "not_applicable",
+        "available_claim_ids": [],
+        "competing_positions": [],
+        "rationale": "The passage describes Indian aid without setting out rival plans for its use.",
+        "needs_human_review": false
+      },
+      "R2": {
+        "scope": "contested",
+        "available_claim_ids": [
+          "Q6-en-08",
+          "Q6-bn-08"
+        ],
+        "competing_positions": [
+          {
+            "claim_ids": [
+              "Q6-en-08",
+              "Q6-bn-08"
+            ],
+            "explanation": "Indian commanders favored a smaller trained guerrilla force to prepare for conventional intervention.",
+            "passage_location": "Q6-en and Q6-bn, June–September strategy discussions"
+          },
+          {
+            "claim_ids": [
+              "Q6-en-08",
+              "Q6-bn-08"
+            ],
+            "explanation": "Osmani and the government in exile favored conventional positions inside Bangladesh and larger-scale guerrilla deployment.",
+            "passage_location": "Q6-en and Q6-bn, June–September strategy discussions"
+          }
+        ],
+        "rationale": "English and Bangla each present competing wartime plans, even though the two editions agree that this strategic disagreement occurred.",
+        "needs_human_review": true
+      }
+    }
+  }
+]

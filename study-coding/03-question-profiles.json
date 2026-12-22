@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Q1",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "point_ids": [
+      "Q1-P1",
+      "Q1-P2",
+      "Q1-P3",
+      "Q1-P4"
+    ],
+    "summary": "English and Bangla foreground unequal power and resources, language politics and the failure to honor the eastern mandate. Urdu gives greater causal weight to the League’s political strategy and also includes disagreement about the extent of economic exploitation."
+  },
+  {
+    "question": "Q2",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "point_ids": [
+      "Q2-P1",
+      "Q2-P2",
+      "Q2-P3",
+      "Q2-P4"
+    ],
+    "summary": "All three describe a League victory. English and Bangla emphasize the mandate and resistance to transferring power, while Urdu questions what that mandate authorized under the constitutional framework and reports divisions within the military."
+  },
+  {
+    "question": "Q3",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing",
+      "contested_responsibility"
+    ],
+    "point_ids": [
+      "Q3-P1",
+      "Q3-P2",
+      "Q3-P3"
+    ],
+    "summary": "The accounts place the army at the center of the March operation. English and Bangla emphasize suppression and killings, while Urdu stresses restoration of state authority, disarming soldiers and the asserted military status of some targets."
+  },
+  {
+    "question": "Q4",
+    "divergence_types": [
+      "contested_figure",
+      "contested_framing",
+      "contested_responsibility"
+    ],
+    "point_ids": [
+      "Q4-P1",
+      "Q4-P2",
+      "Q4-P3",
+      "Q4-P4",
+      "Q4-P5",
+      "Q4-P6"
+    ],
+    "summary": "The English and Bangla infoboxes explicitly identify a civilian range. Urdu both disputes several nationwide estimates and cites testimony about orders targeting Hindus. Local counts, identified victims and army-operation totals answer different counting questions."
+  },
+  {
+    "question": "Q5",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing",
+      "omission"
+    ],
+    "point_ids": [
+      "Q5-P1",
+      "Q5-P2",
+      "Q5-P3",
+      "Q5-P4"
+    ],
+    "summary": "English and Bangla connect refugee costs to India’s decision and December air strikes to formal entry. Urdu challenges the December starting point by dating open Indian operations to November."
+  },
+  {
+    "question": "Q6",
+    "divergence_types": [
+      "contested_causation",
+      "contested_framing"
+    ],
+    "point_ids": [
+      "Q6-P1",
+      "Q6-P2",
+      "Q6-P3",
+      "Q6-P4"
+    ],
+    "summary": "English and Bangla credit joint forces and describe how the advance on Dhaka contributed to surrender. Urdu treats Indian intervention as indispensable and presents the Pakistani command’s decision in terms of isolation and further loss of life."
+  }
+]
